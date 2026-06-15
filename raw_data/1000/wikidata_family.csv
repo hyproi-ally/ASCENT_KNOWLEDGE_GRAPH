@@ -1,0 +1,1001 @@
+parent,parentLabel,child,childLabel
+http://www.wikidata.org/entity/Q232725,Aurelia,http://www.wikidata.org/entity/Q1048,Julius Caesar
+http://www.wikidata.org/entity/Q314710,Gaius Julius Caesar,http://www.wikidata.org/entity/Q1048,Julius Caesar
+http://www.wikidata.org/entity/Q66606210,Damodardas Mulchand Modi,http://www.wikidata.org/entity/Q1058,Narendra Modi
+http://www.wikidata.org/entity/Q84346121,Priti Adani,http://www.wikidata.org/entity/Q1058,Narendra Modi
+http://www.wikidata.org/entity/Q105529920,Heeraben Modi,http://www.wikidata.org/entity/Q1058,Narendra Modi
+http://www.wikidata.org/entity/Q938872,Giovanni Verri,http://www.wikidata.org/entity/Q1064,Alessandro Manzoni
+http://www.wikidata.org/entity/Q3769235,Giulia Beccaria,http://www.wikidata.org/entity/Q1064,Alessandro Manzoni
+http://www.wikidata.org/entity/Q3904035,Pietro Manzoni,http://www.wikidata.org/entity/Q1064,Alessandro Manzoni
+http://www.wikidata.org/entity/Q3611787,Alighiero di Bellincione,http://www.wikidata.org/entity/Q1067,Dante Alighieri
+http://www.wikidata.org/entity/Q3637724,Bella degli Abati,http://www.wikidata.org/entity/Q1067,Dante Alighieri
+http://www.wikidata.org/entity/Q4112334,Virginia Clinton Kelley,http://www.wikidata.org/entity/Q1124,Bill Clinton
+http://www.wikidata.org/entity/Q4112404,William Jefferson Blythe Jr.,http://www.wikidata.org/entity/Q1124,Bill Clinton
+http://www.wikidata.org/entity/Q1047,Jawaharlal Nehru,http://www.wikidata.org/entity/Q1149,Indira Gandhi
+http://www.wikidata.org/entity/Q3633365,Kamala Nehru,http://www.wikidata.org/entity/Q1149,Indira Gandhi
+http://www.wikidata.org/entity/Q19294986,Louis Berlioz,http://www.wikidata.org/entity/Q1151,Hector Berlioz
+http://www.wikidata.org/entity/Q19975103,Pierre-Joseph Ravel,http://www.wikidata.org/entity/Q1178,Maurice Ravel
+http://www.wikidata.org/entity/Q110397611,Marie Ravel,http://www.wikidata.org/entity/Q1178,Maurice Ravel
+http://www.wikidata.org/entity/Q2982766,Julia Lennon,http://www.wikidata.org/entity/Q1203,John Lennon
+http://www.wikidata.org/entity/Q3646297,Alfred Lennon,http://www.wikidata.org/entity/Q1203,John Lennon
+http://www.wikidata.org/entity/Q102066963,Mauro Leone,http://www.wikidata.org/entity/Q1235,Giovanni Leone
+http://www.wikidata.org/entity/Q102067047,Maria Gioffredi,http://www.wikidata.org/entity/Q1235,Giovanni Leone
+http://www.wikidata.org/entity/Q56161700,Rose Eshun,http://www.wikidata.org/entity/Q1254,Kofi Annan
+http://www.wikidata.org/entity/Q56161718,Henry Reginald Annan,http://www.wikidata.org/entity/Q1254,Kofi Annan
+http://www.wikidata.org/entity/Q18638458,Yusuf Butros Ghali,http://www.wikidata.org/entity/Q1257,Boutros Boutros-Ghali
+http://www.wikidata.org/entity/Q74308033,Nan Thaung,http://www.wikidata.org/entity/Q1264,U Thant
+http://www.wikidata.org/entity/Q74308336,Po Hnit,http://www.wikidata.org/entity/Q1264,U Thant
+http://www.wikidata.org/entity/Q53300,Hjalmar Hammarskjöld,http://www.wikidata.org/entity/Q1267,Dag Hammarskjöld
+http://www.wikidata.org/entity/Q19591937,Agnes Maria Carolina Almquist,http://www.wikidata.org/entity/Q1267,Dag Hammarskjöld
+http://www.wikidata.org/entity/Q651253,Nicolas Chopin,http://www.wikidata.org/entity/Q1268,Frédéric Chopin
+http://www.wikidata.org/entity/Q9356382,Tekla Justyna Chopin,http://www.wikidata.org/entity/Q1268,Frédéric Chopin
+http://www.wikidata.org/entity/Q21556684,Sydney Jebb,http://www.wikidata.org/entity/Q1275,Gladwyn Jebb
+http://www.wikidata.org/entity/Q75946069,Rose Chichester,http://www.wikidata.org/entity/Q1275,Gladwyn Jebb
+http://www.wikidata.org/entity/Q108418453,Marsha Klonitsky,http://www.wikidata.org/entity/Q1276,Leonard Cohen
+http://www.wikidata.org/entity/Q108418474,Nathan Bernard Cohen,http://www.wikidata.org/entity/Q1276,Leonard Cohen
+http://www.wikidata.org/entity/Q2140187,Étienne Pascal,http://www.wikidata.org/entity/Q1290,Blaise Pascal
+http://www.wikidata.org/entity/Q109833285,Antoinette Begon,http://www.wikidata.org/entity/Q1290,Blaise Pascal
+http://www.wikidata.org/entity/Q1328,Manuel Montt,http://www.wikidata.org/entity/Q1298,Pedro Montt
+http://www.wikidata.org/entity/Q6112391,Rosario Montt Goyenechea,http://www.wikidata.org/entity/Q1298,Pedro Montt
+http://www.wikidata.org/entity/Q102227684,Mauricio Riesco,http://www.wikidata.org/entity/Q1300,Germán Riesco
+http://www.wikidata.org/entity/Q102227685,Carlota Errázuriz Zañarta,http://www.wikidata.org/entity/Q1300,Germán Riesco
+http://www.wikidata.org/entity/Q7631165,Subha Tulfah al-Mussallat,http://www.wikidata.org/entity/Q1316,Saddam Hussein
+http://www.wikidata.org/entity/Q16051068,Hussein 'Abid al-Majid,http://www.wikidata.org/entity/Q1316,Saddam Hussein
+http://www.wikidata.org/entity/Q1951898,Mohammed bin Awad bin Laden,http://www.wikidata.org/entity/Q1317,Osama bin Laden
+http://www.wikidata.org/entity/Q13582314,Hamida al-Attas,http://www.wikidata.org/entity/Q1317,Osama bin Laden
+http://www.wikidata.org/entity/Q1326,Federico Errázuriz Zañartu,http://www.wikidata.org/entity/Q1319,Federico Errázuriz Echaurren
+http://www.wikidata.org/entity/Q5409445,Eulogia Echaurren,http://www.wikidata.org/entity/Q1319,Federico Errázuriz Echaurren
+http://www.wikidata.org/entity/Q5994655,Manuel de Balmaceda Ballesteros,http://www.wikidata.org/entity/Q1322,José Manuel Balmaceda
+http://www.wikidata.org/entity/Q102227376,Encarnacion Fernández Salas,http://www.wikidata.org/entity/Q1322,José Manuel Balmaceda
+http://www.wikidata.org/entity/Q1333,Francisco Antonio Pinto,http://www.wikidata.org/entity/Q1324,Aníbal Pinto
+http://www.wikidata.org/entity/Q5984669,Luisa Garmendia,http://www.wikidata.org/entity/Q1324,Aníbal Pinto
+http://www.wikidata.org/entity/Q78951,August von Hayek,http://www.wikidata.org/entity/Q1325,Friedrich Hayek
+http://www.wikidata.org/entity/Q5866317,Francisco Javier Errázuriz Aldunate,http://www.wikidata.org/entity/Q1326,Federico Errázuriz Zañartu
+http://www.wikidata.org/entity/Q102227687,Josefa Zañartu y Manso,http://www.wikidata.org/entity/Q1326,Federico Errázuriz Zañartu
+http://www.wikidata.org/entity/Q2893338,Santiago Pérez Salas,http://www.wikidata.org/entity/Q1327,José Joaquín Pérez
+http://www.wikidata.org/entity/Q5992482,Manuel Bulnes Quevedo,http://www.wikidata.org/entity/Q1329,Manuel Bulnes
+http://www.wikidata.org/entity/Q66671,Maria Elisabeth Lämmerhirt,http://www.wikidata.org/entity/Q1339,Johann Sebastian Bach
+http://www.wikidata.org/entity/Q309470,Johann Ambrosius Bach,http://www.wikidata.org/entity/Q1339,Johann Sebastian Bach
+http://www.wikidata.org/entity/Q1525940,Giovanni Battista Vivaldi,http://www.wikidata.org/entity/Q1340,Antonio Vivaldi
+http://www.wikidata.org/entity/Q20013710,Camilla Calicchio,http://www.wikidata.org/entity/Q1340,Antonio Vivaldi
+http://www.wikidata.org/entity/Q14565177,Ernest Gygax,http://www.wikidata.org/entity/Q1379,Gary Gygax
+http://www.wikidata.org/entity/Q14565179,Almina Burdick Gygax,http://www.wikidata.org/entity/Q1379,Gary Gygax
+http://www.wikidata.org/entity/Q280722,Ilya Ulyanov,http://www.wikidata.org/entity/Q1394,Vladimir Lenin
+http://www.wikidata.org/entity/Q470041,Maria Ulyanova,http://www.wikidata.org/entity/Q1394,Vladimir Lenin
+http://www.wikidata.org/entity/Q60841634,Magia Polla,http://www.wikidata.org/entity/Q1398,Virgil
+http://www.wikidata.org/entity/Q823072,Bernardo di Niccolò Machiavelli,http://www.wikidata.org/entity/Q1399,Niccolò Machiavelli
+http://www.wikidata.org/entity/Q111456925,Bartolomea di Stefano Nelli,http://www.wikidata.org/entity/Q1399,Niccolò Machiavelli
+http://www.wikidata.org/entity/Q7452592,Petracco,http://www.wikidata.org/entity/Q1401,Petrarch
+http://www.wikidata.org/entity/Q110738792,Eietta Canigiani,http://www.wikidata.org/entity/Q1401,Petrarch
+http://www.wikidata.org/entity/Q1048,Julius Caesar,http://www.wikidata.org/entity/Q1405,Augustus
+http://www.wikidata.org/entity/Q231696,Atia,http://www.wikidata.org/entity/Q1405,Augustus
+http://www.wikidata.org/entity/Q363084,Gaius Octavius,http://www.wikidata.org/entity/Q1405,Augustus
+http://www.wikidata.org/entity/Q1405,Augustus,http://www.wikidata.org/entity/Q1407,Tiberius
+http://www.wikidata.org/entity/Q342512,Tiberius Claudius Nero,http://www.wikidata.org/entity/Q1407,Tiberius
+http://www.wikidata.org/entity/Q469701,Livia,http://www.wikidata.org/entity/Q1407,Tiberius
+http://www.wikidata.org/entity/Q2165262,Marcus Gallius,http://www.wikidata.org/entity/Q1407,Tiberius
+http://www.wikidata.org/entity/Q191039,Germanicus,http://www.wikidata.org/entity/Q1409,Caligula
+http://www.wikidata.org/entity/Q229413,Agrippina the Elder,http://www.wikidata.org/entity/Q1409,Caligula
+http://www.wikidata.org/entity/Q156778,Nero Claudius Drusus,http://www.wikidata.org/entity/Q1411,Claudius
+http://www.wikidata.org/entity/Q229836,Antonia Minor,http://www.wikidata.org/entity/Q1411,Claudius
+http://www.wikidata.org/entity/Q1411,Claudius,http://www.wikidata.org/entity/Q1413,Nero
+http://www.wikidata.org/entity/Q154732,Agrippina the Younger,http://www.wikidata.org/entity/Q1413,Nero
+http://www.wikidata.org/entity/Q351503,Gnaeus Domitius Ahenobarbus,http://www.wikidata.org/entity/Q1413,Nero
+http://www.wikidata.org/entity/Q2577717,Mummia Achaica,http://www.wikidata.org/entity/Q1414,Galba
+http://www.wikidata.org/entity/Q3656115,Gaius Sulpicius Galba,http://www.wikidata.org/entity/Q1414,Galba
+http://www.wikidata.org/entity/Q6658867,Livia Ocellina,http://www.wikidata.org/entity/Q1414,Galba
+http://www.wikidata.org/entity/Q432416,Lucius Salvius Otho,http://www.wikidata.org/entity/Q1416,Otho
+http://www.wikidata.org/entity/Q12271359,Albia Terentia,http://www.wikidata.org/entity/Q1416,Otho
+http://www.wikidata.org/entity/Q268892,Sextilia,http://www.wikidata.org/entity/Q1417,Vitellius
+http://www.wikidata.org/entity/Q351491,Lucius Vitellius the Elder,http://www.wikidata.org/entity/Q1417,Vitellius
+http://www.wikidata.org/entity/Q448568,Vespasia Polla,http://www.wikidata.org/entity/Q1419,Vespasian
+http://www.wikidata.org/entity/Q1033173,Titus Flavius Sabinus,http://www.wikidata.org/entity/Q1419,Vespasian
+http://www.wikidata.org/entity/Q1419,Vespasian,http://www.wikidata.org/entity/Q1421,Titus
+http://www.wikidata.org/entity/Q241102,Domitilla the Elder,http://www.wikidata.org/entity/Q1421,Titus
+http://www.wikidata.org/entity/Q1419,Vespasian,http://www.wikidata.org/entity/Q1423,Domitian
+http://www.wikidata.org/entity/Q241102,Domitilla the Elder,http://www.wikidata.org/entity/Q1423,Domitian
+http://www.wikidata.org/entity/Q12286097,Marcus Cocceius Nerva,http://www.wikidata.org/entity/Q1424,Nerva
+http://www.wikidata.org/entity/Q12293630,Octavia Sergia Plotilla,http://www.wikidata.org/entity/Q1424,Nerva
+http://www.wikidata.org/entity/Q1424,Nerva,http://www.wikidata.org/entity/Q1425,Trajan
+http://www.wikidata.org/entity/Q15973389,Caroline Aupick,http://www.wikidata.org/entity/Q501,Charles Baudelaire
+http://www.wikidata.org/entity/Q21198371,Chérubin Joseph Beyle,http://www.wikidata.org/entity/Q502,Stendhal
+http://www.wikidata.org/entity/Q21198372,Caroline Adelaïde Henriette Gagnon,http://www.wikidata.org/entity/Q502,Stendhal
+http://www.wikidata.org/entity/Q3086081,Francesco Zola,http://www.wikidata.org/entity/Q504,Émile Zola
+http://www.wikidata.org/entity/Q3588827,Émilie Aubert,http://www.wikidata.org/entity/Q504,Émile Zola
+http://www.wikidata.org/entity/Q61670649,Semyon Vysotsky,http://www.wikidata.org/entity/Q512,Vladimir Vysotsky
+http://www.wikidata.org/entity/Q131723430,Nina Vysotskaya,http://www.wikidata.org/entity/Q512,Vladimir Vysotsky
+http://www.wikidata.org/entity/Q151869,Carlo Bonaparte,http://www.wikidata.org/entity/Q517,Napoleon
+http://www.wikidata.org/entity/Q151995,Maria-Letizia Bonaparte,http://www.wikidata.org/entity/Q517,Napoleon
+http://www.wikidata.org/entity/Q61969084,Jean-Joseph Pasteur,http://www.wikidata.org/entity/Q529,Louis Pasteur
+http://www.wikidata.org/entity/Q124330340,Gunborg Stenmark,http://www.wikidata.org/entity/Q530,Ingemar Stenmark
+http://www.wikidata.org/entity/Q2299673,Joseph Léopold Sigisbert Hugo,http://www.wikidata.org/entity/Q535,Q535
+http://www.wikidata.org/entity/Q3491058,Sophie Trébuchet,http://www.wikidata.org/entity/Q535,Q535
+http://www.wikidata.org/entity/Q100989071,Domenico Garibaldi,http://www.wikidata.org/entity/Q539,Giuseppe Garibaldi
+http://www.wikidata.org/entity/Q70045,Horst Kasner,http://www.wikidata.org/entity/Q567,Angela Merkel
+http://www.wikidata.org/entity/Q14646844,Herlind Kasner,http://www.wikidata.org/entity/Q567,Angela Merkel
+http://www.wikidata.org/entity/Q848,Arturo Alessandri,http://www.wikidata.org/entity/Q576,Jorge Alessandri
+http://www.wikidata.org/entity/Q6112161,Rosa Ester Rodríguez Velasco,http://www.wikidata.org/entity/Q576,Jorge Alessandri
+http://www.wikidata.org/entity/Q21198374,Simão Vaz de Camões,http://www.wikidata.org/entity/Q590,Q590
+http://www.wikidata.org/entity/Q21198376,Ana de Sá de Macedo,http://www.wikidata.org/entity/Q590,Q590
+http://www.wikidata.org/entity/Q11648747,Nobuyuki Suzuki,http://www.wikidata.org/entity/Q600,Ichiro Suzuki
+http://www.wikidata.org/entity/Q22339200,William Henry Bloomberg,http://www.wikidata.org/entity/Q607,Michael Bloomberg
+http://www.wikidata.org/entity/Q22339203,Charlotte Bloomberg,http://www.wikidata.org/entity/Q607,Michael Bloomberg
+http://www.wikidata.org/entity/Q41500870,Jorge Messi,http://www.wikidata.org/entity/Q615,Lionel Messi
+http://www.wikidata.org/entity/Q110245,Niklas Koppernigk the Elder,http://www.wikidata.org/entity/Q619,Nicolaus Copernicus
+http://www.wikidata.org/entity/Q20950518,Barbara Koppernigk,http://www.wikidata.org/entity/Q619,Nicolaus Copernicus
+http://www.wikidata.org/entity/Q2853566,Antoine-Émile Moulin,http://www.wikidata.org/entity/Q632,Jean Moulin
+http://www.wikidata.org/entity/Q1780491,Scott Young,http://www.wikidata.org/entity/Q633,Neil Young
+http://www.wikidata.org/entity/Q39991,Ptolemy XII Auletes,http://www.wikidata.org/entity/Q635,Cleopatra
+http://www.wikidata.org/entity/Q40242,Cleopatra V of Egypt,http://www.wikidata.org/entity/Q635,Cleopatra
+http://www.wikidata.org/entity/Q139783376,Magister Christian Benjamin Friedrich Vischer,http://www.wikidata.org/entity/Q651,Friedrich Theodor Vischer
+http://www.wikidata.org/entity/Q139783461,Christiane Regine Stäudlin,http://www.wikidata.org/entity/Q651,Friedrich Theodor Vischer
+http://www.wikidata.org/entity/Q21198380,Jeanne Antoinette Desarcey,http://www.wikidata.org/entity/Q675,André-Marie Ampère
+http://www.wikidata.org/entity/Q108802338,Jean Poquelin,http://www.wikidata.org/entity/Q687,Molière
+http://www.wikidata.org/entity/Q467805,Mary Shakespeare,http://www.wikidata.org/entity/Q692,William Shakespeare
+http://www.wikidata.org/entity/Q719706,John Shakespeare,http://www.wikidata.org/entity/Q692,William Shakespeare
+http://www.wikidata.org/entity/Q6702757,Lula Mae Hardaway,http://www.wikidata.org/entity/Q714,Stevie Wonder
+http://www.wikidata.org/entity/Q378676,Hoelun,http://www.wikidata.org/entity/Q720,Genghis Khan
+http://www.wikidata.org/entity/Q573157,Yesugei,http://www.wikidata.org/entity/Q720,Genghis Khan
+http://www.wikidata.org/entity/Q108839139,Jean Racine,http://www.wikidata.org/entity/Q742,Jean Racine
+http://www.wikidata.org/entity/Q108839140,Jeanne Sconin,http://www.wikidata.org/entity/Q742,Jean Racine
+http://www.wikidata.org/entity/Q63439566,Nicolas Verlaine,http://www.wikidata.org/entity/Q755,Paul Verlaine
+http://www.wikidata.org/entity/Q63439684,Élisa Verlaine,http://www.wikidata.org/entity/Q755,Paul Verlaine
+http://www.wikidata.org/entity/Q371916,Ser Piero da Vinci,http://www.wikidata.org/entity/Q762,Leonardo da Vinci
+http://www.wikidata.org/entity/Q9185238,diddy de epstini,http://www.wikidata.org/entity/Q762,Leonardo da Vinci
+http://www.wikidata.org/entity/Q1300,Germán Riesco,http://www.wikidata.org/entity/Q815,Gabriel Gonzáles Videla
+http://www.wikidata.org/entity/Q2076585,Afanasiy Bulgakov,http://www.wikidata.org/entity/Q835,Mikhail Bulgakov
+http://www.wikidata.org/entity/Q125489477,Varvara Mikhailovna Bulgakova,http://www.wikidata.org/entity/Q835,Mikhail Bulgakov
+http://www.wikidata.org/entity/Q777997,Arseny Tarkovsky,http://www.wikidata.org/entity/Q853,Andrei Tarkovsky
+http://www.wikidata.org/entity/Q85865549,Maria Tarkovskaya,http://www.wikidata.org/entity/Q853,Andrei Tarkovsky
+http://www.wikidata.org/entity/Q241535,Keke Geladze,http://www.wikidata.org/entity/Q855,Joseph Stalin
+http://www.wikidata.org/entity/Q717406,Besarion Jughashvili,http://www.wikidata.org/entity/Q855,Joseph Stalin
+http://www.wikidata.org/entity/Q1300,Germán Riesco,http://www.wikidata.org/entity/Q857,Juan Luis Sanfuentes
+http://www.wikidata.org/entity/Q7406464,Salvador Sanfuentes,http://www.wikidata.org/entity/Q857,Juan Luis Sanfuentes
+http://www.wikidata.org/entity/Q444595,Perictione,http://www.wikidata.org/entity/Q859,Plato
+http://www.wikidata.org/entity/Q667017,Ariston of Athens,http://www.wikidata.org/entity/Q859,Plato
+http://www.wikidata.org/entity/Q64523701,Aleksandr Brodsky,http://www.wikidata.org/entity/Q862,Joseph Brodsky
+http://www.wikidata.org/entity/Q3050463,Nicomachus,http://www.wikidata.org/entity/Q868,Aristotle
+http://www.wikidata.org/entity/Q17711441,Mary Wilkinson Streep,http://www.wikidata.org/entity/Q873,Meryl Streep
+http://www.wikidata.org/entity/Q153658,Hannah Chaplin,http://www.wikidata.org/entity/Q882,Charlie Chaplin
+http://www.wikidata.org/entity/Q4391952,Charles Chaplin Sr.,http://www.wikidata.org/entity/Q882,Charlie Chaplin
+http://www.wikidata.org/entity/Q11731620,Józef Wincenty Piłsudski,http://www.wikidata.org/entity/Q885,Józef Piłsudski
+http://www.wikidata.org/entity/Q11769095,Maria Piłsudska,http://www.wikidata.org/entity/Q885,Józef Piłsudski
+http://www.wikidata.org/entity/Q10322682,Mabel Suffield,http://www.wikidata.org/entity/Q892,J. R. R. Tolkien
+http://www.wikidata.org/entity/Q76335458,Arthur Reuel Tolkien,http://www.wikidata.org/entity/Q892,J. R. R. Tolkien
+http://www.wikidata.org/entity/Q127099,Hermann Kafka,http://www.wikidata.org/entity/Q905,Franz Kafka
+http://www.wikidata.org/entity/Q25343319,Julie Löwy,http://www.wikidata.org/entity/Q905,Franz Kafka
+http://www.wikidata.org/entity/Q5935213,Jorge Guillermo Borges Haslam,http://www.wikidata.org/entity/Q909,Jorge Luis Borges
+http://www.wikidata.org/entity/Q6526650,Leonor Acevedo Suárez,http://www.wikidata.org/entity/Q909,Jorge Luis Borges
+http://www.wikidata.org/entity/Q2263186,Phaenarete,http://www.wikidata.org/entity/Q913,Socrates
+http://www.wikidata.org/entity/Q2303035,Sophroniscus,http://www.wikidata.org/entity/Q913,Socrates
+http://www.wikidata.org/entity/Q3177180,Jens Amundsen,http://www.wikidata.org/entity/Q926,Roald Amundsen
+http://www.wikidata.org/entity/Q2417786,Kurt Mulisch,http://www.wikidata.org/entity/Q927,Harry Mulisch
+http://www.wikidata.org/entity/Q2582389,Alice Schwarz,http://www.wikidata.org/entity/Q927,Harry Mulisch
+http://www.wikidata.org/entity/Q3126832,Hannah Ayscough,http://www.wikidata.org/entity/Q935,Isaac Newton
+http://www.wikidata.org/entity/Q26776969,Isaac Newton Sr.,http://www.wikidata.org/entity/Q935,Isaac Newton
+http://www.wikidata.org/entity/Q88665,Hermann Einstein,http://www.wikidata.org/entity/Q937,Albert Einstein
+http://www.wikidata.org/entity/Q4357787,Pauline Koch,http://www.wikidata.org/entity/Q937,Albert Einstein
+http://www.wikidata.org/entity/Q233603,Carlota Joaquina of Spain,http://www.wikidata.org/entity/Q939,Pedro I of Brazil
+http://www.wikidata.org/entity/Q676301,John VI of Portugal,http://www.wikidata.org/entity/Q939,Pedro I of Brazil
+http://www.wikidata.org/entity/Q17278182,Donald Tusk,http://www.wikidata.org/entity/Q946,Donald Tusk
+http://www.wikidata.org/entity/Q17278183,Ewa Tusk,http://www.wikidata.org/entity/Q946,Donald Tusk
+http://www.wikidata.org/entity/Q5082226,Charles Russell Bardeen,http://www.wikidata.org/entity/Q949,John Bardeen
+http://www.wikidata.org/entity/Q2085290,Karol Wojtyła,http://www.wikidata.org/entity/Q989,John Paul II
+http://www.wikidata.org/entity/Q5371654,Emilia Wojtyła,http://www.wikidata.org/entity/Q989,John Paul II
+http://www.wikidata.org/entity/Q28335746,Mikhail Andreyevich Dostoevsky,http://www.wikidata.org/entity/Q991,Fyodor Dostoyevsky
+http://www.wikidata.org/entity/Q28790325,Maria Dostoyevskaya,http://www.wikidata.org/entity/Q991,Fyodor Dostoyevsky
+http://www.wikidata.org/entity/Q4409476,Dmitri Ivanovich Sakharov,http://www.wikidata.org/entity/Q997,Andrei Sakharov
+http://www.wikidata.org/entity/Q106867744,Yekaterina Sakharova,http://www.wikidata.org/entity/Q997,Andrei Sakharov
+http://www.wikidata.org/entity/Q11735530,Karamchand Uttamchand Gandhi,http://www.wikidata.org/entity/Q1001,Mahatma Gandhi
+http://www.wikidata.org/entity/Q48438546,Putlibai Karamchand Gandhi,http://www.wikidata.org/entity/Q1001,Mahatma Gandhi
+http://www.wikidata.org/entity/Q204473,Robert Darwin,http://www.wikidata.org/entity/Q1035,Charles Darwin
+http://www.wikidata.org/entity/Q7648718,Susannah Wedgwood,http://www.wikidata.org/entity/Q1035,Charles Darwin
+http://www.wikidata.org/entity/Q1992380,Nils Ingemarsson Linnaeus,http://www.wikidata.org/entity/Q1043,Carl Linnaeus
+http://www.wikidata.org/entity/Q19387900,Christina Brodersonia,http://www.wikidata.org/entity/Q1043,Carl Linnaeus
+http://www.wikidata.org/entity/Q380148,Motilal Nehru,http://www.wikidata.org/entity/Q1047,Jawaharlal Nehru
+http://www.wikidata.org/entity/Q62572509,Swarup Rani Nehru,http://www.wikidata.org/entity/Q1047,Jawaharlal Nehru
+http://www.wikidata.org/entity/Q458119,Mary Ball Washington,http://www.wikidata.org/entity/Q23,George Washington
+http://www.wikidata.org/entity/Q768342,Augustine Washington,http://www.wikidata.org/entity/Q23,George Washington
+http://www.wikidata.org/entity/Q14623675,Q14623675,http://www.wikidata.org/entity/Q42,Douglas Adams
+http://www.wikidata.org/entity/Q14623678,Janet Adams,http://www.wikidata.org/entity/Q42,Douglas Adams
+http://www.wikidata.org/entity/Q649593,Barack Obama Sr.,http://www.wikidata.org/entity/Q76,Barack Obama
+http://www.wikidata.org/entity/Q766106,Stanley Ann Dunham,http://www.wikidata.org/entity/Q76,Barack Obama
+http://www.wikidata.org/entity/Q16492,Mary Lee Woods,http://www.wikidata.org/entity/Q80,Tim Berners-Lee
+http://www.wikidata.org/entity/Q5166696,Conway Berners-Lee,http://www.wikidata.org/entity/Q80,Tim Berners-Lee
+http://www.wikidata.org/entity/Q3335588,Nancy Hanks Lincoln,http://www.wikidata.org/entity/Q91,Abraham Lincoln
+http://www.wikidata.org/entity/Q3525359,Thomas Lincoln,http://www.wikidata.org/entity/Q91,Abraham Lincoln
+http://www.wikidata.org/entity/Q16354867,Nicole Tribert,http://www.wikidata.org/entity/Q157,François Hollande
+http://www.wikidata.org/entity/Q16354870,Georges Hollande,http://www.wikidata.org/entity/Q157,François Hollande
+http://www.wikidata.org/entity/Q47354511,Mary Fleur Mount,http://www.wikidata.org/entity/Q192,David Cameron
+http://www.wikidata.org/entity/Q47354540,Ian Donald Cameron,http://www.wikidata.org/entity/Q192,David Cameron
+http://www.wikidata.org/entity/Q23505,George H. W. Bush,http://www.wikidata.org/entity/Q207,George W. Bush
+http://www.wikidata.org/entity/Q190628,Barbara Bush,http://www.wikidata.org/entity/Q207,George W. Bush
+http://www.wikidata.org/entity/Q156280,Leopold Mozart,http://www.wikidata.org/entity/Q254,Wolfgang Amadeus Mozart
+http://www.wikidata.org/entity/Q167981,Anna Maria Mozart,http://www.wikidata.org/entity/Q254,Wolfgang Amadeus Mozart
+http://www.wikidata.org/entity/Q2153541,Johann van Beethoven,http://www.wikidata.org/entity/Q255,Ludwig van Beethoven
+http://www.wikidata.org/entity/Q14507972,Maria Magdalena van Beethoven,http://www.wikidata.org/entity/Q255,Ludwig van Beethoven
+http://www.wikidata.org/entity/Q66305710,Jacques Champollion,http://www.wikidata.org/entity/Q260,Jean-François Champollion
+http://www.wikidata.org/entity/Q15268944,Eugène Morand,http://www.wikidata.org/entity/Q272,Paul Morand
+http://www.wikidata.org/entity/Q21198367,Juan Rodríguez de Silva,http://www.wikidata.org/entity/Q297,Diego Velázquez
+http://www.wikidata.org/entity/Q21198368,Jerónima Velázquez,http://www.wikidata.org/entity/Q297,Diego Velázquez
+http://www.wikidata.org/entity/Q4377426,Vernon Presley,http://www.wikidata.org/entity/Q303,Elvis Presley
+http://www.wikidata.org/entity/Q12363015,Gladys Presley,http://www.wikidata.org/entity/Q303,Elvis Presley
+http://www.wikidata.org/entity/Q4121315,José Piñera Carvallo,http://www.wikidata.org/entity/Q306,Sebastián Piñera
+http://www.wikidata.org/entity/Q47494696,Michelle Vidal Melgarejo,http://www.wikidata.org/entity/Q306,Sebastián Piñera
+http://www.wikidata.org/entity/Q313765,Vincenzo Galilei,http://www.wikidata.org/entity/Q307,Galileo Galilei
+http://www.wikidata.org/entity/Q3769231,Giulia Ammannati,http://www.wikidata.org/entity/Q307,Galileo Galilei
+http://www.wikidata.org/entity/Q1649494,Alberto Bachelet,http://www.wikidata.org/entity/Q320,Michelle Bachelet
+http://www.wikidata.org/entity/Q6173642,Ángela Jeria,http://www.wikidata.org/entity/Q320,Michelle Bachelet
+http://www.wikidata.org/entity/Q475,Eduardo Frei Montalva,http://www.wikidata.org/entity/Q326,Eduardo Frei Ruiz-Tagle
+http://www.wikidata.org/entity/Q5695438,María Ruiz-Tagle,http://www.wikidata.org/entity/Q326,Eduardo Frei Ruiz-Tagle
+http://www.wikidata.org/entity/Q3898147,Paul Sarkozy,http://www.wikidata.org/entity/Q329,Nicolas Sarkozy
+http://www.wikidata.org/entity/Q16338080,Andrée Mallah,http://www.wikidata.org/entity/Q329,Nicolas Sarkozy
+http://www.wikidata.org/entity/Q5830275,Ema Escobar,http://www.wikidata.org/entity/Q331,Ricardo Lagos
+http://www.wikidata.org/entity/Q16494097,Miguel Aylwin Gajardo,http://www.wikidata.org/entity/Q335,Patricio Aylwin
+http://www.wikidata.org/entity/Q353,Blanche of Castile,http://www.wikidata.org/entity/Q346,Louis IX of France
+http://www.wikidata.org/entity/Q165284,Louis VIII of France,http://www.wikidata.org/entity/Q346,Louis IX of France
+http://www.wikidata.org/entity/Q78500,Alois Hitler,http://www.wikidata.org/entity/Q352,Adolf Hitler
+http://www.wikidata.org/entity/Q158314,Klara Hitler,http://www.wikidata.org/entity/Q352,Adolf Hitler
+http://www.wikidata.org/entity/Q232144,Eleanor of England,http://www.wikidata.org/entity/Q353,Blanche of Castile
+http://www.wikidata.org/entity/Q295268,Alfonso VIII of Castile,http://www.wikidata.org/entity/Q353,Blanche of Castile
+http://www.wikidata.org/entity/Q21198369,John Shipton,http://www.wikidata.org/entity/Q360,Julian Assange
+http://www.wikidata.org/entity/Q21198370,Christine Assange,http://www.wikidata.org/entity/Q360,Julian Assange
+http://www.wikidata.org/entity/Q13733027,Daminik Lucevič,http://www.wikidata.org/entity/Q377,Yanka Kupala
+http://www.wikidata.org/entity/Q13733106,Bianihna Lucevič,http://www.wikidata.org/entity/Q377,Yanka Kupala
+http://www.wikidata.org/entity/Q62519423,Abram Zimmerman,http://www.wikidata.org/entity/Q392,Bob Dylan
+http://www.wikidata.org/entity/Q62519478,Beatrice Stone,http://www.wikidata.org/entity/Q392,Bob Dylan
+http://www.wikidata.org/entity/Q470313,Cedella Booker,http://www.wikidata.org/entity/Q409,Bob Marley
+http://www.wikidata.org/entity/Q7060741,Norval Marley,http://www.wikidata.org/entity/Q409,Bob Marley
+http://www.wikidata.org/entity/Q3945880,Salvador Allende Castro,http://www.wikidata.org/entity/Q440,Salvador Allende
+http://www.wikidata.org/entity/Q33026707,Laura Gossens Uribe,http://www.wikidata.org/entity/Q440,Salvador Allende
+http://www.wikidata.org/entity/Q1210539,Didier Drogba,http://www.wikidata.org/entity/Q448,Denis Diderot
+http://www.wikidata.org/entity/Q94829101,Justus Christian Felix Seidel,http://www.wikidata.org/entity/Q464,Philipp Ludwig von Seidel
+http://www.wikidata.org/entity/Q8308563,Frédéric Rimbaud,http://www.wikidata.org/entity/Q493,Arthur Rimbaud
+http://www.wikidata.org/entity/Q17148576,Vitalie Rimbaud,http://www.wikidata.org/entity/Q493,Arthur Rimbaud
+http://www.wikidata.org/entity/Q822765,Woldemar von Löwendal,http://www.wikidata.org/entity/Q498,"Ulrich Frédéric Woldemar, Comte de Lowendal"
+http://www.wikidata.org/entity/Q96951378,Q96951378,http://www.wikidata.org/entity/Q498,"Ulrich Frédéric Woldemar, Comte de Lowendal"
+http://www.wikidata.org/entity/Q3184256,Joseph-François Baudelaire,http://www.wikidata.org/entity/Q501,Charles Baudelaire
+http://www.wikidata.org/entity/Q714856,Marcus Ulpius Traianus,http://www.wikidata.org/entity/Q1425,Trajan
+http://www.wikidata.org/entity/Q3132611,Marcia,http://www.wikidata.org/entity/Q1425,Trajan
+http://www.wikidata.org/entity/Q17291275,Robert Federer,http://www.wikidata.org/entity/Q1426,Roger Federer
+http://www.wikidata.org/entity/Q17291278,Lynette Federer,http://www.wikidata.org/entity/Q1426,Roger Federer
+http://www.wikidata.org/entity/Q1425,Trajan,http://www.wikidata.org/entity/Q1427,Hadrian
+http://www.wikidata.org/entity/Q452705,Domitia Paulina,http://www.wikidata.org/entity/Q1427,Hadrian
+http://www.wikidata.org/entity/Q2280800,Publius Aelius Hadrianus Afer,http://www.wikidata.org/entity/Q1427,Hadrian
+http://www.wikidata.org/entity/Q1427,Hadrian,http://www.wikidata.org/entity/Q1429,Antoninus Pius
+http://www.wikidata.org/entity/Q1230832,Titus Aurelius Fulvus,http://www.wikidata.org/entity/Q1429,Antoninus Pius
+http://www.wikidata.org/entity/Q12272328,Arria Fadilla,http://www.wikidata.org/entity/Q1429,Antoninus Pius
+http://www.wikidata.org/entity/Q1429,Antoninus Pius,http://www.wikidata.org/entity/Q1430,Marcus Aurelius
+http://www.wikidata.org/entity/Q1292169,Marcus Annius Verus,http://www.wikidata.org/entity/Q1430,Marcus Aurelius
+http://www.wikidata.org/entity/Q1815905,Calvisia Domitia Lucilla,http://www.wikidata.org/entity/Q1430,Marcus Aurelius
+http://www.wikidata.org/entity/Q1429,Antoninus Pius,http://www.wikidata.org/entity/Q1433,Lucius Verus
+http://www.wikidata.org/entity/Q455034,Lucius Aelius Caesar,http://www.wikidata.org/entity/Q1433,Lucius Verus
+http://www.wikidata.org/entity/Q4828789,Avidia,http://www.wikidata.org/entity/Q1433,Lucius Verus
+http://www.wikidata.org/entity/Q1430,Marcus Aurelius,http://www.wikidata.org/entity/Q1434,Commodus
+http://www.wikidata.org/entity/Q236936,Faustina the Younger,http://www.wikidata.org/entity/Q1434,Commodus
+http://www.wikidata.org/entity/Q109611689,Helvius Successus,http://www.wikidata.org/entity/Q1436,Pertinax
+http://www.wikidata.org/entity/Q3656249,Quintus Petronius Didius Severus,http://www.wikidata.org/entity/Q1440,Didius Julianus
+http://www.wikidata.org/entity/Q4687729,Aemilia Clara,http://www.wikidata.org/entity/Q1440,Didius Julianus
+http://www.wikidata.org/entity/Q1236655,Publius Septimius Geta,http://www.wikidata.org/entity/Q1442,Septimius Severus
+http://www.wikidata.org/entity/Q12297788,Fulvia Pia,http://www.wikidata.org/entity/Q1442,Septimius Severus
+http://www.wikidata.org/entity/Q1442,Septimius Severus,http://www.wikidata.org/entity/Q1446,Caracalla
+http://www.wikidata.org/entity/Q229246,Julia Domna,http://www.wikidata.org/entity/Q1446,Caracalla
+http://www.wikidata.org/entity/Q100488578,Peter Hernandez,http://www.wikidata.org/entity/Q1450,Bruno Mars
+http://www.wikidata.org/entity/Q100488613,Bernadette San Pedro Bayot,http://www.wikidata.org/entity/Q1450,Bruno Mars
+http://www.wikidata.org/entity/Q2854731,Mariano Marcos,http://www.wikidata.org/entity/Q1463,Ferdinand Marcos
+http://www.wikidata.org/entity/Q21207926,Josefa Edralin Marcos,http://www.wikidata.org/entity/Q1463,Ferdinand Marcos
+http://www.wikidata.org/entity/Q1480,Corazon Aquino,http://www.wikidata.org/entity/Q1464,Benigno Aquino III
+http://www.wikidata.org/entity/Q222805,Ninoy Aquino,http://www.wikidata.org/entity/Q1464,Benigno Aquino III
+http://www.wikidata.org/entity/Q2590288,George Arnold Escher,http://www.wikidata.org/entity/Q1470,M. C. Escher
+http://www.wikidata.org/entity/Q19391546,Sara Adriana Gleichman,http://www.wikidata.org/entity/Q1470,M. C. Escher
+http://www.wikidata.org/entity/Q2447682,José Cojuangco,http://www.wikidata.org/entity/Q1480,Corazon Aquino
+http://www.wikidata.org/entity/Q107070337,Demetria Sumulong,http://www.wikidata.org/entity/Q1480,Corazon Aquino
+http://www.wikidata.org/entity/Q20655617,Arthémil Brasillach,http://www.wikidata.org/entity/Q1488,Robert Brasillach
+http://www.wikidata.org/entity/Q20655632,Marguerite Redo,http://www.wikidata.org/entity/Q1488,Robert Brasillach
+http://www.wikidata.org/entity/Q42293555,Rui de Rui de Magalhães,http://www.wikidata.org/entity/Q1496,Ferdinand Magellan
+http://www.wikidata.org/entity/Q100953577,Alda de Mesquita,http://www.wikidata.org/entity/Q1496,Ferdinand Magellan
+http://www.wikidata.org/entity/Q12971771,Teodora Alonso,http://www.wikidata.org/entity/Q1500,José Rizal
+http://www.wikidata.org/entity/Q36170137,Francisco Mercado,http://www.wikidata.org/entity/Q1500,José Rizal
+http://www.wikidata.org/entity/Q55916654,Johanna Rosina Wagner-Geyer,http://www.wikidata.org/entity/Q1511,Richard Wagner
+http://www.wikidata.org/entity/Q102061876,Carl Friedrich Wagner,http://www.wikidata.org/entity/Q1511,Richard Wagner
+http://www.wikidata.org/entity/Q325068,Thomas Stevenson,http://www.wikidata.org/entity/Q1512,Robert Louis Stevenson
+http://www.wikidata.org/entity/Q20968044,Matilde Margaret Isabella Stevenson,http://www.wikidata.org/entity/Q1512,Robert Louis Stevenson
+http://www.wikidata.org/entity/Q115537348,Dorothy Bonita Joplin,http://www.wikidata.org/entity/Q1514,Q1514
+http://www.wikidata.org/entity/Q157918,Seti I,http://www.wikidata.org/entity/Q1523,Ramesses II
+http://www.wikidata.org/entity/Q270381,Tuya,http://www.wikidata.org/entity/Q1523,Ramesses II
+http://www.wikidata.org/entity/Q1303195,Seti,http://www.wikidata.org/entity/Q1526,Ramesses I
+http://www.wikidata.org/entity/Q312402,Setnakhte,http://www.wikidata.org/entity/Q1528,Ramesses III
+http://www.wikidata.org/entity/Q1321008,Tiy-Merenese,http://www.wikidata.org/entity/Q1528,Ramesses III
+http://www.wikidata.org/entity/Q1528,Ramesses III,http://www.wikidata.org/entity/Q1532,Ramesses IV
+http://www.wikidata.org/entity/Q739331,Tyti,http://www.wikidata.org/entity/Q1532,Ramesses IV
+http://www.wikidata.org/entity/Q3846543,Marcus Tullius Cicero,http://www.wikidata.org/entity/Q1541,Cicero
+http://www.wikidata.org/entity/Q92432276,Helvia,http://www.wikidata.org/entity/Q1541,Cicero
+http://www.wikidata.org/entity/Q21179300,Stephen Koenig Armstrong,http://www.wikidata.org/entity/Q1615,Neil Armstrong
+http://www.wikidata.org/entity/Q21179311,Viola Louise Engel,http://www.wikidata.org/entity/Q1615,Neil Armstrong
+http://www.wikidata.org/entity/Q1063612,Charles August Lindbergh,http://www.wikidata.org/entity/Q1618,Charles Lindbergh
+http://www.wikidata.org/entity/Q89919073,Evangeline Lodge Land,http://www.wikidata.org/entity/Q1618,Charles Lindbergh
+http://www.wikidata.org/entity/Q8006654,"William Cecil, 5th Marquess of Exeter",http://www.wikidata.org/entity/Q1628,"David Cecil, 6th Marquess of Exeter"
+http://www.wikidata.org/entity/Q75270811,Myra Orde-Powlett,http://www.wikidata.org/entity/Q1628,"David Cecil, 6th Marquess of Exeter"
+http://www.wikidata.org/entity/Q3241476,Line Marsa,http://www.wikidata.org/entity/Q1631,Édith Piaf
+http://www.wikidata.org/entity/Q3262015,Louis Gassion,http://www.wikidata.org/entity/Q1631,Édith Piaf
+http://www.wikidata.org/entity/Q130239099,Pierre Quoirez,http://www.wikidata.org/entity/Q1646,Françoise Sagan
+http://www.wikidata.org/entity/Q1162399,Daniel Rudisha,http://www.wikidata.org/entity/Q1659,David Rudisha
+http://www.wikidata.org/entity/Q105946919,Joseph Ginsburg,http://www.wikidata.org/entity/Q1698,Serge Gainsbourg
+http://www.wikidata.org/entity/Q110948673,Olia Ginsburg,http://www.wikidata.org/entity/Q1698,Serge Gainsbourg
+http://www.wikidata.org/entity/Q3351401,Olivier Séchan,http://www.wikidata.org/entity/Q1716,Renaud
+http://www.wikidata.org/entity/Q107315171,Solange Mériaux/Séchan,http://www.wikidata.org/entity/Q1716,Renaud
+http://www.wikidata.org/entity/Q97068316,Silvio Ciccone,http://www.wikidata.org/entity/Q1744,Madonna
+http://www.wikidata.org/entity/Q97068329,Madonna Louise Fortin,http://www.wikidata.org/entity/Q1744,Madonna
+http://www.wikidata.org/entity/Q1446,Caracalla,http://www.wikidata.org/entity/Q1762,Elagabalus
+http://www.wikidata.org/entity/Q232380,Julia Soaemias,http://www.wikidata.org/entity/Q1762,Elagabalus
+http://www.wikidata.org/entity/Q276309,Sextus Varius Marcellus,http://www.wikidata.org/entity/Q1762,Elagabalus
+http://www.wikidata.org/entity/Q107305788,William Fitzgerald,http://www.wikidata.org/entity/Q1768,Ella Fitzgerald
+http://www.wikidata.org/entity/Q107305789,Q107305789,http://www.wikidata.org/entity/Q1768,Ella Fitzgerald
+http://www.wikidata.org/entity/Q1446,Caracalla,http://www.wikidata.org/entity/Q1769,Severus Alexander
+http://www.wikidata.org/entity/Q1762,Elagabalus,http://www.wikidata.org/entity/Q1769,Severus Alexander
+http://www.wikidata.org/entity/Q235090,Julia Avita Mamaea,http://www.wikidata.org/entity/Q1769,Severus Alexander
+http://www.wikidata.org/entity/Q2494981,Gessius Marcianus,http://www.wikidata.org/entity/Q1769,Severus Alexander
+http://www.wikidata.org/entity/Q9137973,Ababa,http://www.wikidata.org/entity/Q1777,Maximinus Thrax
+http://www.wikidata.org/entity/Q108494520,Ulpia Gordiana,http://www.wikidata.org/entity/Q1782,Gordian I
+http://www.wikidata.org/entity/Q108494571,Maecius Marullus,http://www.wikidata.org/entity/Q1782,Gordian I
+http://www.wikidata.org/entity/Q7496354,Shigenobu Murofushi,http://www.wikidata.org/entity/Q1784,Koji Murofushi
+http://www.wikidata.org/entity/Q9335391,Serafina Moritz,http://www.wikidata.org/entity/Q1784,Koji Murofushi
+http://www.wikidata.org/entity/Q85539932,Misha Aznavourian,http://www.wikidata.org/entity/Q1785,Charles Aznavour
+http://www.wikidata.org/entity/Q1786,Jan I Carondelet,http://www.wikidata.org/entity/Q1788,Claude I Carondelet
+http://www.wikidata.org/entity/Q1905851,Marty Wilde,http://www.wikidata.org/entity/Q1790,Kim Wilde
+http://www.wikidata.org/entity/Q1786,Jan I Carondelet,http://www.wikidata.org/entity/Q1791,Jan II Carondelet
+http://www.wikidata.org/entity/Q6758405,Marcus Pupienus Maximus,http://www.wikidata.org/entity/Q1797,Pupienus
+http://www.wikidata.org/entity/Q12283222,Clodia Pulchra,http://www.wikidata.org/entity/Q1797,Pupienus
+http://www.wikidata.org/entity/Q109745236,Pescennia Marcellina,http://www.wikidata.org/entity/Q1797,Pupienus
+http://www.wikidata.org/entity/Q1786,Jan I Carondelet,http://www.wikidata.org/entity/Q1798,Ferry Carondelet
+http://www.wikidata.org/entity/Q1782,Gordian I,http://www.wikidata.org/entity/Q1803,Gordian II
+http://www.wikidata.org/entity/Q3655577,Fabia Orestilla,http://www.wikidata.org/entity/Q1803,Gordian II
+http://www.wikidata.org/entity/Q100234015,Caelius Calvinus,http://www.wikidata.org/entity/Q1805,Balbinus
+http://www.wikidata.org/entity/Q1803,Gordian II,http://www.wikidata.org/entity/Q1812,Gordian III
+http://www.wikidata.org/entity/Q443278,Maecia Faustina,http://www.wikidata.org/entity/Q1812,Gordian III
+http://www.wikidata.org/entity/Q12299551,Junius Balbus,http://www.wikidata.org/entity/Q1812,Gordian III
+http://www.wikidata.org/entity/Q4356923,Julius Marinus,http://www.wikidata.org/entity/Q1817,Philip the Arab
+http://www.wikidata.org/entity/Q3579983,Edouard Otlet,http://www.wikidata.org/entity/Q1868,Q1868
+http://www.wikidata.org/entity/Q6058603,Anders Pärson,http://www.wikidata.org/entity/Q1933,Anja Pärson
+http://www.wikidata.org/entity/Q728717,Mangué Cissé,http://www.wikidata.org/entity/Q1936,Djibril Cissé
+http://www.wikidata.org/entity/Q16354832,Yvonne Lorrain,http://www.wikidata.org/entity/Q2038,François Mitterrand
+http://www.wikidata.org/entity/Q16354834,Joseph Mitterrand,http://www.wikidata.org/entity/Q2038,François Mitterrand
+http://www.wikidata.org/entity/Q3132274,Henri de Gaulle,http://www.wikidata.org/entity/Q2042,Charles de Gaulle
+http://www.wikidata.org/entity/Q16354853,Jeanne Maillot,http://www.wikidata.org/entity/Q2042,Charles de Gaulle
+http://www.wikidata.org/entity/Q273671,Seneca the Elder,http://www.wikidata.org/entity/Q2054,Seneca
+http://www.wikidata.org/entity/Q11926234,Helvia,http://www.wikidata.org/entity/Q2054,Seneca
+http://www.wikidata.org/entity/Q42430742,Donald Lynch,http://www.wikidata.org/entity/Q2071,David Lynch
+http://www.wikidata.org/entity/Q104373665,Sunny Lynch,http://www.wikidata.org/entity/Q2071,David Lynch
+http://www.wikidata.org/entity/Q49463421,Ferdinand Hirscher,http://www.wikidata.org/entity/Q2072,Q2072
+http://www.wikidata.org/entity/Q599666,Antonio Ascari,http://www.wikidata.org/entity/Q2086,Alberto Ascari
+http://www.wikidata.org/entity/Q11968887,Finn Aamodt,http://www.wikidata.org/entity/Q2097,Kjetil André Aamodt
+http://www.wikidata.org/entity/Q121305813,Flaccilla,http://www.wikidata.org/entity/Q2098,Martial
+http://www.wikidata.org/entity/Q16354565,François Chirac,http://www.wikidata.org/entity/Q2105,Jacques Chirac
+http://www.wikidata.org/entity/Q16354830,Marie-Louise Valette,http://www.wikidata.org/entity/Q2105,Jacques Chirac
+http://www.wikidata.org/entity/Q3047839,Edmond Giscard d'Estaing,http://www.wikidata.org/entity/Q2124,Valéry Giscard d'Estaing
+http://www.wikidata.org/entity/Q16354844,May Bardoux,http://www.wikidata.org/entity/Q2124,Valéry Giscard d'Estaing
+http://www.wikidata.org/entity/Q16006056,Janakinath Bose,http://www.wikidata.org/entity/Q2153,Subhas Chandra Bose
+http://www.wikidata.org/entity/Q19665745,Prabhabati Bose,http://www.wikidata.org/entity/Q2153,Subhas Chandra Bose
+http://www.wikidata.org/entity/Q98699958,Eddie Charles Gunderson,http://www.wikidata.org/entity/Q2172,Lance Armstrong
+http://www.wikidata.org/entity/Q98699980,Linda Gayle Mooneyham,http://www.wikidata.org/entity/Q2172,Lance Armstrong
+http://www.wikidata.org/entity/Q62604166,Léon Pompidou,http://www.wikidata.org/entity/Q2185,Georges Pompidou
+http://www.wikidata.org/entity/Q58176045,Edwin Eugene Aldrin Sr.,http://www.wikidata.org/entity/Q2252,Buzz Aldrin
+http://www.wikidata.org/entity/Q131924637,Marion Gladys Moon,http://www.wikidata.org/entity/Q2252,Buzz Aldrin
+http://www.wikidata.org/entity/Q3293507,Publius Cornelius Scipio,http://www.wikidata.org/entity/Q2253,Scipio Africanus
+http://www.wikidata.org/entity/Q20499663,Pomponia,http://www.wikidata.org/entity/Q2253,Scipio Africanus
+http://www.wikidata.org/entity/Q1405,Augustus,http://www.wikidata.org/entity/Q2259,Julia the Elder
+http://www.wikidata.org/entity/Q233444,Scribonia,http://www.wikidata.org/entity/Q2259,Julia the Elder
+http://www.wikidata.org/entity/Q96244379,Amos Mefford Hanks,http://www.wikidata.org/entity/Q2263,Tom Hanks
+http://www.wikidata.org/entity/Q96244398,Janet Marylyn Frager,http://www.wikidata.org/entity/Q2263,Tom Hanks
+http://www.wikidata.org/entity/Q298168,Lucius Aemilius Paullus Macedonicus,http://www.wikidata.org/entity/Q2307,Scipio Aemilianus
+http://www.wikidata.org/entity/Q1241388,Publius Cornelius Scipio,http://www.wikidata.org/entity/Q2307,Scipio Aemilianus
+http://www.wikidata.org/entity/Q12289911,Papiria,http://www.wikidata.org/entity/Q2307,Scipio Aemilianus
+http://www.wikidata.org/entity/Q19958807,Johann Konrad Adenauer,http://www.wikidata.org/entity/Q2492,Konrad Adenauer
+http://www.wikidata.org/entity/Q4419898,"Joseph Ratzinger, Sr.",http://www.wikidata.org/entity/Q2494,Benedict XVI
+http://www.wikidata.org/entity/Q100441774,Maria Peintner,http://www.wikidata.org/entity/Q2494,Benedict XVI
+http://www.wikidata.org/entity/Q1903042,Martha Frahm,http://www.wikidata.org/entity/Q2514,Willy Brandt
+http://www.wikidata.org/entity/Q21464462,Ludovica Schmidt,http://www.wikidata.org/entity/Q2516,Helmut Schmidt
+http://www.wikidata.org/entity/Q21464538,Gustav Ludwig Schmidt,http://www.wikidata.org/entity/Q2516,Helmut Schmidt
+http://www.wikidata.org/entity/Q15979457,Hans Kohl,http://www.wikidata.org/entity/Q2518,Helmut Kohl
+http://www.wikidata.org/entity/Q15979458,Cäcilie Kohl,http://www.wikidata.org/entity/Q2518,Helmut Kohl
+http://www.wikidata.org/entity/Q40560902,Erika Vosseler,http://www.wikidata.org/entity/Q2530,Gerhard Schröder
+http://www.wikidata.org/entity/Q114302589,Fritz Schröder,http://www.wikidata.org/entity/Q2530,Gerhard Schröder
+http://www.wikidata.org/entity/Q15979411,Wilhelm Joachim Gauck,http://www.wikidata.org/entity/Q2538,Joachim Gauck
+http://www.wikidata.org/entity/Q15979413,Olga Gauck,http://www.wikidata.org/entity/Q2538,Joachim Gauck
+http://www.wikidata.org/entity/Q15979303,Rudolf Wulff,http://www.wikidata.org/entity/Q2540,Christian Wulff
+http://www.wikidata.org/entity/Q15979304,Dagmar Wulff,http://www.wikidata.org/entity/Q2540,Christian Wulff
+http://www.wikidata.org/entity/Q28194145,Karl Theodor Herzog,http://www.wikidata.org/entity/Q2563,Roman Herzog
+http://www.wikidata.org/entity/Q60650,Ernst von Weizsäcker,http://www.wikidata.org/entity/Q2567,Richard von Weizsäcker
+http://www.wikidata.org/entity/Q94776729,Marianne von Weizsäcker,http://www.wikidata.org/entity/Q2567,Richard von Weizsäcker
+http://www.wikidata.org/entity/Q94944876,Karl Carstens,http://www.wikidata.org/entity/Q2569,Karl Carstens
+http://www.wikidata.org/entity/Q1484216,John Romita Sr.,http://www.wikidata.org/entity/Q2570,Q2570
+http://www.wikidata.org/entity/Q2039073,Otto Heinemann,http://www.wikidata.org/entity/Q2573,Gustav Heinemann
+http://www.wikidata.org/entity/Q314834,Robert Vaughn,http://www.wikidata.org/entity/Q2593,Matthew Vaughn
+http://www.wikidata.org/entity/Q75345238,George Albert Harley de Vere Drummond,http://www.wikidata.org/entity/Q2593,Matthew Vaughn
+http://www.wikidata.org/entity/Q75872055,Kathy Ceaton,http://www.wikidata.org/entity/Q2593,Matthew Vaughn
+http://www.wikidata.org/entity/Q57451835,Elisabeth Heuss,http://www.wikidata.org/entity/Q2594,Theodor Heuss
+http://www.wikidata.org/entity/Q57452141,Ludwig Heuss,http://www.wikidata.org/entity/Q2594,Theodor Heuss
+http://www.wikidata.org/entity/Q14084294,Jim McCartney,http://www.wikidata.org/entity/Q2599,Paul McCartney
+http://www.wikidata.org/entity/Q14084302,Mary McCartney,http://www.wikidata.org/entity/Q2599,Paul McCartney
+http://www.wikidata.org/entity/Q2427392,Filippo Pacelli,http://www.wikidata.org/entity/Q2604,Pius XII
+http://www.wikidata.org/entity/Q105944446,Richard Henry Parkin Starkey,http://www.wikidata.org/entity/Q2632,Ringo Starr
+http://www.wikidata.org/entity/Q105944447,Elsie Starkey,http://www.wikidata.org/entity/Q2632,Ringo Starr
+http://www.wikidata.org/entity/Q105944181,Harold Hargreaves Harrison,http://www.wikidata.org/entity/Q2643,George Harrison
+http://www.wikidata.org/entity/Q105944183,Louise Anne Harrison,http://www.wikidata.org/entity/Q2643,George Harrison
+http://www.wikidata.org/entity/Q110457107,Katharina Ebert,http://www.wikidata.org/entity/Q2646,Friedrich Ebert
+http://www.wikidata.org/entity/Q110457772,Karl Ebert,http://www.wikidata.org/entity/Q2646,Friedrich Ebert
+http://www.wikidata.org/entity/Q76241421,Willingham Franklin,http://www.wikidata.org/entity/Q2655,John Franklin
+http://www.wikidata.org/entity/Q96078654,Hannah Weekes,http://www.wikidata.org/entity/Q2655,John Franklin
+http://www.wikidata.org/entity/Q96242216,Hans Robert Ludwig von Beneckendorff und von Hindenburg,http://www.wikidata.org/entity/Q2667,Paul von Hindenburg
+http://www.wikidata.org/entity/Q96242252,Luise Schwickart,http://www.wikidata.org/entity/Q2667,Paul von Hindenburg
+http://www.wikidata.org/entity/Q130526563,Wilma Scarberry,http://www.wikidata.org/entity/Q2673,Chuck Norris
+http://www.wikidata.org/entity/Q130526564,Ray Norris,http://www.wikidata.org/entity/Q2673,Chuck Norris
+http://www.wikidata.org/entity/Q58600,"Frederick III, German Emperor",http://www.wikidata.org/entity/Q2677,Wilhelm II
+http://www.wikidata.org/entity/Q116728,"Victoria, Princess Royal",http://www.wikidata.org/entity/Q2677,Wilhelm II
+http://www.wikidata.org/entity/Q3288486,Gustav Schwarzenegger,http://www.wikidata.org/entity/Q2685,Arnold Schwarzenegger
+http://www.wikidata.org/entity/Q23800370,Aurelia Schwarzenegger,http://www.wikidata.org/entity/Q2685,Arnold Schwarzenegger
+http://www.wikidata.org/entity/Q137737392,Q137737392,http://www.wikidata.org/entity/Q2737,Louis de Funès
+http://www.wikidata.org/entity/Q60445175,Josef Hašek,http://www.wikidata.org/entity/Q2754,Jaroslav Hašek
+http://www.wikidata.org/entity/Q136405195,Q136405195,http://www.wikidata.org/entity/Q2754,Jaroslav Hašek
+http://www.wikidata.org/entity/Q328667,Rajmund Kaczyński,http://www.wikidata.org/entity/Q2757,Lech Kaczyński
+http://www.wikidata.org/entity/Q3266318,Jadwiga Kaczyńska,http://www.wikidata.org/entity/Q2757,Lech Kaczyński
+http://www.wikidata.org/entity/Q107324327,Stanley Dwight,http://www.wikidata.org/entity/Q2808,Elton John
+http://www.wikidata.org/entity/Q107324334,Sheila Eileen Farebrother,http://www.wikidata.org/entity/Q2808,Elton John
+http://www.wikidata.org/entity/Q64555561,Marie Métenier,http://www.wikidata.org/entity/Q11031,Vilfredo Pareto
+http://www.wikidata.org/entity/Q16859253,Jean Bouguer,http://www.wikidata.org/entity/Q11065,Pierre Bouguer
+http://www.wikidata.org/entity/Q115286636,Ernest James Stevens,http://www.wikidata.org/entity/Q11109,John Paul Stevens
+http://www.wikidata.org/entity/Q75442273,Irving Breyer,http://www.wikidata.org/entity/Q11124,Stephen Breyer
+http://www.wikidata.org/entity/Q127427519,Henry A. Day,http://www.wikidata.org/entity/Q11132,Sandra Day O'Connor
+http://www.wikidata.org/entity/Q306870,Abigail Greene Aldrich,http://www.wikidata.org/entity/Q11237,Nelson Aldrich Rockefeller
+http://www.wikidata.org/entity/Q363984,John D. Rockefeller Jr.,http://www.wikidata.org/entity/Q11237,Nelson Aldrich Rockefeller
+http://www.wikidata.org/entity/Q306870,Abigail Greene Aldrich,http://www.wikidata.org/entity/Q11239,David Rockefeller
+http://www.wikidata.org/entity/Q363984,John D. Rockefeller Jr.,http://www.wikidata.org/entity/Q11239,David Rockefeller
+http://www.wikidata.org/entity/Q251556,Ángel Castro y Arguíz,http://www.wikidata.org/entity/Q11256,Fidel Castro
+http://www.wikidata.org/entity/Q107526145,Lina Ruz González,http://www.wikidata.org/entity/Q11256,Fidel Castro
+http://www.wikidata.org/entity/Q16929927,Lucille Browne,http://www.wikidata.org/entity/Q11321,Karl Brown
+http://www.wikidata.org/entity/Q105109691,William H. Brown,http://www.wikidata.org/entity/Q11321,Karl Brown
+http://www.wikidata.org/entity/Q1959913,Richard A Williams Jr,http://www.wikidata.org/entity/Q11459,Serena Williams
+http://www.wikidata.org/entity/Q7099217,Oracene Price,http://www.wikidata.org/entity/Q11459,Serena Williams
+http://www.wikidata.org/entity/Q1060497,Niqmaddu III.,http://www.wikidata.org/entity/Q11513,Ammurapi
+http://www.wikidata.org/entity/Q56166223,José Dinis Aveiro,http://www.wikidata.org/entity/Q11571,Cristiano Ronaldo
+http://www.wikidata.org/entity/Q56166583,Maria Dolores dos Santos Aveiro,http://www.wikidata.org/entity/Q11571,Cristiano Ronaldo
+http://www.wikidata.org/entity/Q1959913,Richard A Williams Jr,http://www.wikidata.org/entity/Q11578,Venus Williams
+http://www.wikidata.org/entity/Q7099217,Oracene Price,http://www.wikidata.org/entity/Q11578,Venus Williams
+http://www.wikidata.org/entity/Q726692,Bernard Dwork,http://www.wikidata.org/entity/Q11580,Cynthia Dwork
+http://www.wikidata.org/entity/Q105078267,Jan Hlaváček,http://www.wikidata.org/entity/Q11581,Andrea Sestini Hlaváčková
+http://www.wikidata.org/entity/Q17303005,Karel Hradecký,http://www.wikidata.org/entity/Q11583,Lucie Hradecká
+http://www.wikidata.org/entity/Q17303006,Pavla Hradecká,http://www.wikidata.org/entity/Q11583,Lucie Hradecká
+http://www.wikidata.org/entity/Q122411020,William Adair,http://www.wikidata.org/entity/Q11595,John Adair
+http://www.wikidata.org/entity/Q327514,Jon Meade Huntsman Sr.,http://www.wikidata.org/entity/Q11607,Jon Meade Huntsman Jr.
+http://www.wikidata.org/entity/Q103812047,Karen Haight,http://www.wikidata.org/entity/Q11607,Jon Meade Huntsman Jr.
+http://www.wikidata.org/entity/Q5481846,Francis Marbury,http://www.wikidata.org/entity/Q11608,Anne Hutchinson
+http://www.wikidata.org/entity/Q75490480,Bridget Dryden,http://www.wikidata.org/entity/Q11608,Anne Hutchinson
+http://www.wikidata.org/entity/Q6774390,Martha Ellen Young Truman,http://www.wikidata.org/entity/Q11613,Harry S. Truman
+http://www.wikidata.org/entity/Q20760312,John Anderson Truman,http://www.wikidata.org/entity/Q11613,Harry S. Truman
+http://www.wikidata.org/entity/Q98100256,Frank Gumm,http://www.wikidata.org/entity/Q11637,Judy Garland
+http://www.wikidata.org/entity/Q98100273,Ethel Marion Milne,http://www.wikidata.org/entity/Q11637,Judy Garland
+http://www.wikidata.org/entity/Q108840783,Walter Fletcher Murray,http://www.wikidata.org/entity/Q11641,Grace Hopper
+http://www.wikidata.org/entity/Q108840790,Mary Campbell van Horne,http://www.wikidata.org/entity/Q11641,Grace Hopper
+http://www.wikidata.org/entity/Q439495,Nadezhda Ilyina,http://www.wikidata.org/entity/Q11659,Nadia Petrova
+http://www.wikidata.org/entity/Q2075239,Peter Graf,http://www.wikidata.org/entity/Q11662,Steffi Graf
+http://www.wikidata.org/entity/Q17303422,Yuri Sharapov,http://www.wikidata.org/entity/Q11666,Maria Sharapova
+http://www.wikidata.org/entity/Q17303424,Elena Sharapova,http://www.wikidata.org/entity/Q11666,Maria Sharapova
+http://www.wikidata.org/entity/Q124131999,Ajit Singh Randhawa,http://www.wikidata.org/entity/Q11668,Nikki Haley
+http://www.wikidata.org/entity/Q124132010,Raj Kaur Randhawa,http://www.wikidata.org/entity/Q11668,Nikki Haley
+http://www.wikidata.org/entity/Q521145,Mario Cuomo,http://www.wikidata.org/entity/Q11673,Andrew Cuomo
+http://www.wikidata.org/entity/Q43900984,Matilda Cuomo,http://www.wikidata.org/entity/Q11673,Andrew Cuomo
+http://www.wikidata.org/entity/Q2886807,Basil A. Paterson,http://www.wikidata.org/entity/Q11674,David Paterson
+http://www.wikidata.org/entity/Q16089983,Bernard Spitzer,http://www.wikidata.org/entity/Q11675,Eliot Spitzer
+http://www.wikidata.org/entity/Q20177117,Louis P. Pataki,http://www.wikidata.org/entity/Q11676,George Pataki
+http://www.wikidata.org/entity/Q8025442,Wink Davenport,http://www.wikidata.org/entity/Q11677,Lindsay Davenport
+http://www.wikidata.org/entity/Q557289,Lei Clijsters,http://www.wikidata.org/entity/Q11685,Kim Clijsters
+http://www.wikidata.org/entity/Q1353286,Erich Spindelegger,http://www.wikidata.org/entity/Q11735,Michael Spindelegger
+http://www.wikidata.org/entity/Q667074,Samuel Karlin,http://www.wikidata.org/entity/Q11748,Anna Karlin
+http://www.wikidata.org/entity/Q25679281,Rudolf Fischer,http://www.wikidata.org/entity/Q11753,Heinz Fischer
+http://www.wikidata.org/entity/Q114627667,Emma Maria Fischer,http://www.wikidata.org/entity/Q11753,Heinz Fischer
+http://www.wikidata.org/entity/Q6991151,Dov Koller,http://www.wikidata.org/entity/Q11755,Daphne Koller
+http://www.wikidata.org/entity/Q2409902,Markus Zamenhof,http://www.wikidata.org/entity/Q11758,L. L. Zamenhof
+http://www.wikidata.org/entity/Q9323052,Rozalia Zamenhof,http://www.wikidata.org/entity/Q11758,L. L. Zamenhof
+http://www.wikidata.org/entity/Q28746231,Klaus Trittin,http://www.wikidata.org/entity/Q11762,Jürgen Trittin
+http://www.wikidata.org/entity/Q109002321,Herbert Khol,http://www.wikidata.org/entity/Q11782,Andreas Khol
+http://www.wikidata.org/entity/Q6218165,"John Adams, Sr.",http://www.wikidata.org/entity/Q11806,John Adams
+http://www.wikidata.org/entity/Q7648645,Susanna Boylston,http://www.wikidata.org/entity/Q11806,John Adams
+http://www.wikidata.org/entity/Q3161892,Jane Randolph Jefferson,http://www.wikidata.org/entity/Q11812,Thomas Jefferson
+http://www.wikidata.org/entity/Q3376670,Peter Jefferson,http://www.wikidata.org/entity/Q11812,Thomas Jefferson
+http://www.wikidata.org/entity/Q3806658,"James Madison, Sr.",http://www.wikidata.org/entity/Q11813,James Madison
+http://www.wikidata.org/entity/Q75766916,Eleanor Rose Conway,http://www.wikidata.org/entity/Q11813,James Madison
+http://www.wikidata.org/entity/Q20760318,Spence Monroe,http://www.wikidata.org/entity/Q11815,James Monroe
+http://www.wikidata.org/entity/Q75766947,Elizabeth Jones,http://www.wikidata.org/entity/Q11815,James Monroe
+http://www.wikidata.org/entity/Q11806,John Adams,http://www.wikidata.org/entity/Q11816,John Quincy Adams
+http://www.wikidata.org/entity/Q206191,Abigail Adams,http://www.wikidata.org/entity/Q11816,John Quincy Adams
+http://www.wikidata.org/entity/Q20767859,Andrew Jackson,http://www.wikidata.org/entity/Q11817,Andrew Jackson
+http://www.wikidata.org/entity/Q75766967,Elizabeth Hutchinson,http://www.wikidata.org/entity/Q11817,Andrew Jackson
+http://www.wikidata.org/entity/Q20767892,Abraham Van Buren,http://www.wikidata.org/entity/Q11820,Martin Van Buren
+http://www.wikidata.org/entity/Q75766985,Maria Hoes,http://www.wikidata.org/entity/Q11820,Martin Van Buren
+http://www.wikidata.org/entity/Q15291073,Luigi Berlusconi,http://www.wikidata.org/entity/Q11860,Silvio Berlusconi
+http://www.wikidata.org/entity/Q15291074,Rosa Bossi,http://www.wikidata.org/entity/Q11860,Silvio Berlusconi
+http://www.wikidata.org/entity/Q387664,Benjamin Harrison V,http://www.wikidata.org/entity/Q11869,William Henry Harrison
+http://www.wikidata.org/entity/Q75765989,Elizabeth Bassett,http://www.wikidata.org/entity/Q11869,William Henry Harrison
+http://www.wikidata.org/entity/Q721855,John Tyler,http://www.wikidata.org/entity/Q11881,John Tyler
+http://www.wikidata.org/entity/Q75766303,Mary Marot Armistead,http://www.wikidata.org/entity/Q11881,John Tyler
+http://www.wikidata.org/entity/Q75805062,Archibald Rowan-Hamilton,http://www.wikidata.org/entity/Q11887,William Rowan Hamilton
+http://www.wikidata.org/entity/Q20767911,Samuel Polk,http://www.wikidata.org/entity/Q11891,James K. Polk
+http://www.wikidata.org/entity/Q75766519,Jane Knox,http://www.wikidata.org/entity/Q11891,James K. Polk
+http://www.wikidata.org/entity/Q11771300,Máté Kornél Hell,http://www.wikidata.org/entity/Q11893,Maximilian Hell
+http://www.wikidata.org/entity/Q7329408,Richard Taylor,http://www.wikidata.org/entity/Q11896,Zachary Taylor
+http://www.wikidata.org/entity/Q75766563,Sarah Dabney Strother,http://www.wikidata.org/entity/Q11896,Zachary Taylor
+http://www.wikidata.org/entity/Q1747204,David Campbell,http://www.wikidata.org/entity/Q11901,Beck
+http://www.wikidata.org/entity/Q4902971,Bibbe Hansen,http://www.wikidata.org/entity/Q11901,Beck
+http://www.wikidata.org/entity/Q354384,Theon of Alexandria,http://www.wikidata.org/entity/Q11903,Hypatia
+http://www.wikidata.org/entity/Q370046,Hugh Everett III,http://www.wikidata.org/entity/Q11907,Mark Oliver Everett
+http://www.wikidata.org/entity/Q4120837,Agustín Edwards Ross,http://www.wikidata.org/entity/Q11952,Agustín Edwards Mac-Clure
+http://www.wikidata.org/entity/Q17155093,Francisco Santos Galvis,http://www.wikidata.org/entity/Q11957,Enrique Santos Montejo
+http://www.wikidata.org/entity/Q130612451,José Ignacio Rivero Alonso,http://www.wikidata.org/entity/Q11973,José Ignacio Rivero
+http://www.wikidata.org/entity/Q3036419,Lynne Spears,http://www.wikidata.org/entity/Q11975,Britney Spears
+http://www.wikidata.org/entity/Q96816262,James Parnell Spears,http://www.wikidata.org/entity/Q11975,Britney Spears
+http://www.wikidata.org/entity/Q15145,José Batlle y Ordóñez,http://www.wikidata.org/entity/Q11976,Lorenzo Batlle Pacheco
+http://www.wikidata.org/entity/Q6787542,Matilde Pacheco,http://www.wikidata.org/entity/Q11976,Lorenzo Batlle Pacheco
+http://www.wikidata.org/entity/Q4348188,Georgia Holt,http://www.wikidata.org/entity/Q12003,Cher
+http://www.wikidata.org/entity/Q108856869,John Sarkisian,http://www.wikidata.org/entity/Q12003,Cher
+http://www.wikidata.org/entity/Q63485856,Josephine Strauss,http://www.wikidata.org/entity/Q13894,Richard Strauss
+http://www.wikidata.org/entity/Q116469070,Edward Fawkes,http://www.wikidata.org/entity/Q13898,Guy Fawkes
+http://www.wikidata.org/entity/Q116469078,Edith Jackson (Blake),http://www.wikidata.org/entity/Q13898,Guy Fawkes
+http://www.wikidata.org/entity/Q167520,Jon Voight,http://www.wikidata.org/entity/Q13909,Angelina Jolie
+http://www.wikidata.org/entity/Q235845,Marcheline Bertrand,http://www.wikidata.org/entity/Q13909,Angelina Jolie
+http://www.wikidata.org/entity/Q3588647,Émile Martel,http://www.wikidata.org/entity/Q13914,Yann Martel
+http://www.wikidata.org/entity/Q44444108,Ralph Madoff,http://www.wikidata.org/entity/Q14043,Bernard Madoff
+http://www.wikidata.org/entity/Q96810762,James Frederick Hall,http://www.wikidata.org/entity/Q14045,Moby
+http://www.wikidata.org/entity/Q96810773,Elizabeth McBride Warner,http://www.wikidata.org/entity/Q14045,Moby
+http://www.wikidata.org/entity/Q106860441,Lydia McFunn Baird,http://www.wikidata.org/entity/Q14049,Spencer Fullerton Baird
+http://www.wikidata.org/entity/Q1519944,José Ignacio de Gorriti,http://www.wikidata.org/entity/Q14077,Juana Manuela Gorriti
+http://www.wikidata.org/entity/Q6626354,Q6626354,http://www.wikidata.org/entity/Q14220,Dana Ron
+http://www.wikidata.org/entity/Q6636408,Arza Ron,http://www.wikidata.org/entity/Q14220,Dana Ron
+http://www.wikidata.org/entity/Q20967498,Isaac Herschel,http://www.wikidata.org/entity/Q14277,William Herschel
+http://www.wikidata.org/entity/Q20967508,Anna Ilse Moritzen,http://www.wikidata.org/entity/Q14277,William Herschel
+http://www.wikidata.org/entity/Q14277,William Herschel,http://www.wikidata.org/entity/Q14278,John Frederick William Herschel
+http://www.wikidata.org/entity/Q20967560,Mary Baldwin,http://www.wikidata.org/entity/Q14278,John Frederick William Herschel
+http://www.wikidata.org/entity/Q12240811,Muhammad Ali al-Hakim,http://www.wikidata.org/entity/Q14283,Muhammad Saeed Al-Hakim
+http://www.wikidata.org/entity/Q3179042,Jimmy Evert,http://www.wikidata.org/entity/Q14286,Chris Evert
+http://www.wikidata.org/entity/Q378483,Taejo of Joseon,http://www.wikidata.org/entity/Q14304,Taejong of Joseon
+http://www.wikidata.org/entity/Q6743293,Sinui,http://www.wikidata.org/entity/Q14304,Taejong of Joseon
+http://www.wikidata.org/entity/Q110941547,Lee Chung-u,http://www.wikidata.org/entity/Q14342,Lee Myung-bak
+http://www.wikidata.org/entity/Q57156908,Roh Pan-seok,http://www.wikidata.org/entity/Q14345,Roh Moo-hyun
+http://www.wikidata.org/entity/Q6784157,Park Seong-bin,http://www.wikidata.org/entity/Q14356,Park Chung-hee
+http://www.wikidata.org/entity/Q7847850,Baek Nam-ui,http://www.wikidata.org/entity/Q14356,Park Chung-hee
+http://www.wikidata.org/entity/Q79906103,Chun Sang-woo,http://www.wikidata.org/entity/Q14362,Chun Doo-hwan
+http://www.wikidata.org/entity/Q156033,Johann Stamitz,http://www.wikidata.org/entity/Q14421,Anton Stamitz
+http://www.wikidata.org/entity/Q11637,Judy Garland,http://www.wikidata.org/entity/Q14441,Liza Minnelli
+http://www.wikidata.org/entity/Q51535,Vincente Minnelli,http://www.wikidata.org/entity/Q14441,Liza Minnelli
+http://www.wikidata.org/entity/Q175250,Vittorio Emanuele I of Sardinia,http://www.wikidata.org/entity/Q14451,"Maria Cristina of Savoy, Queen of the Two Sicilies"
+http://www.wikidata.org/entity/Q260505,Maria Theresa of Austria-Este,http://www.wikidata.org/entity/Q14451,"Maria Cristina of Savoy, Queen of the Two Sicilies"
+http://www.wikidata.org/entity/Q84620432,Donald Henry Fey,http://www.wikidata.org/entity/Q14540,Tina Fey
+http://www.wikidata.org/entity/Q5856863,Favila,http://www.wikidata.org/entity/Q14655,Pelagius
+http://www.wikidata.org/entity/Q364808,Adolf von Hildebrand,http://www.wikidata.org/entity/Q14678,Dietrich von Hildebrand
+http://www.wikidata.org/entity/Q14724,Veikko Kankkonen,http://www.wikidata.org/entity/Q14727,Anssi Kankkonen
+http://www.wikidata.org/entity/Q63750958,Esa Klinga,http://www.wikidata.org/entity/Q14734,Jani Klinga
+http://www.wikidata.org/entity/Q76153682,Mary Bazett,http://www.wikidata.org/entity/Q14837,Louis Leakey
+http://www.wikidata.org/entity/Q76153694,Harry Leakey,http://www.wikidata.org/entity/Q14837,Louis Leakey
+http://www.wikidata.org/entity/Q1058572,Sviatoslav I of Kiev,http://www.wikidata.org/entity/Q14974,Vladimir the Great
+http://www.wikidata.org/entity/Q2334263,Malusha of Dereva,http://www.wikidata.org/entity/Q14974,Vladimir the Great
+http://www.wikidata.org/entity/Q7996,Ivan the Terrible,http://www.wikidata.org/entity/Q14980,Dmitry of Uglich
+http://www.wikidata.org/entity/Q151623,Maria Nagaya,http://www.wikidata.org/entity/Q14980,Dmitry of Uglich
+http://www.wikidata.org/entity/Q95387818,Edmond Poullet,http://www.wikidata.org/entity/Q14993,Prosper Poullet
+http://www.wikidata.org/entity/Q118559449,Sergey Ivanovich Griboedov,http://www.wikidata.org/entity/Q15001,Alexander Griboyedov
+http://www.wikidata.org/entity/Q120126710,Anastasia Fyodorovna Griboedova,http://www.wikidata.org/entity/Q15001,Alexander Griboyedov
+http://www.wikidata.org/entity/Q21192355,Leung Zung-Jan,http://www.wikidata.org/entity/Q15023,CY Leung
+http://www.wikidata.org/entity/Q9210881,Lee Ya-ching,http://www.wikidata.org/entity/Q15025,Audrey Tang
+http://www.wikidata.org/entity/Q2220909,Tung Chao Yung,http://www.wikidata.org/entity/Q15027,Tung Chee Hwa
+http://www.wikidata.org/entity/Q10566149,Gu Lizhen,http://www.wikidata.org/entity/Q15027,Tung Chee Hwa
+http://www.wikidata.org/entity/Q301282,Xi Zhongxun,http://www.wikidata.org/entity/Q15031,Xi Jinping
+http://www.wikidata.org/entity/Q17499761,Qi Xin,http://www.wikidata.org/entity/Q15031,Xi Jinping
+http://www.wikidata.org/entity/Q133841735,Mary Székely,http://www.wikidata.org/entity/Q15079,Louis C.K.
+http://www.wikidata.org/entity/Q501740,Lorenzo Batlle y Grau,http://www.wikidata.org/entity/Q15145,José Batlle y Ordóñez
+http://www.wikidata.org/entity/Q728925,Luis Batlle Berres Pérez,http://www.wikidata.org/entity/Q15147,Jorge Batlle Ibáñez
+http://www.wikidata.org/entity/Q2877957,Matilde Ibáñez Tálice,http://www.wikidata.org/entity/Q15147,Jorge Batlle Ibáñez
+http://www.wikidata.org/entity/Q36450,Catherine II of Russia,http://www.wikidata.org/entity/Q15189,Paul I of Russia
+http://www.wikidata.org/entity/Q151789,Peter III of Russia,http://www.wikidata.org/entity/Q15189,Paul I of Russia
+http://www.wikidata.org/entity/Q15189,Paul I of Russia,http://www.wikidata.org/entity/Q15193,Alexander I of Russia
+http://www.wikidata.org/entity/Q57632,Sophie Dorothee of Württemberg,http://www.wikidata.org/entity/Q15193,Alexander I of Russia
+http://www.wikidata.org/entity/Q56260323,Samuel Skowroński,http://www.wikidata.org/entity/Q15208,Catherine I of Russia
+http://www.wikidata.org/entity/Q56260324,Dorothea Skowrońska,http://www.wikidata.org/entity/Q15208,Catherine I of Russia
+http://www.wikidata.org/entity/Q64340526,Theodor Fries,http://www.wikidata.org/entity/Q15405,Elias Magnus Fries
+http://www.wikidata.org/entity/Q15405,Elias Magnus Fries,http://www.wikidata.org/entity/Q15410,Theodor Magnus Fries
+http://www.wikidata.org/entity/Q99646044,Christina Fries,http://www.wikidata.org/entity/Q15410,Theodor Magnus Fries
+http://www.wikidata.org/entity/Q15410,Theodor Magnus Fries,http://www.wikidata.org/entity/Q15414,Klas Robert Elias Fries
+http://www.wikidata.org/entity/Q15410,Theodor Magnus Fries,http://www.wikidata.org/entity/Q15417,Thore Christian Elias Fries
+http://www.wikidata.org/entity/Q4648123,A. M. Hamilton,http://www.wikidata.org/entity/Q15451,W. D. Hamilton
+http://www.wikidata.org/entity/Q3807008,Jane Hamilton,http://www.wikidata.org/entity/Q15462,William Hamilton
+http://www.wikidata.org/entity/Q6678919,Lord Archibald Hamilton,http://www.wikidata.org/entity/Q15462,William Hamilton
+http://www.wikidata.org/entity/Q3732364,Ernest Hamilton,http://www.wikidata.org/entity/Q15467,William McLean Hamilton
+http://www.wikidata.org/entity/Q8017525,William Richard Hamilton,http://www.wikidata.org/entity/Q15469,William John Hamilton
+http://www.wikidata.org/entity/Q75284150,Juliana Udny,http://www.wikidata.org/entity/Q15469,William John Hamilton
+http://www.wikidata.org/entity/Q18531358,William Hamilton,http://www.wikidata.org/entity/Q15474,"Sir William Hamilton, 9th Baronet"
+http://www.wikidata.org/entity/Q76177827,Elizabeth Stirling,http://www.wikidata.org/entity/Q15474,"Sir William Hamilton, 9th Baronet"
+http://www.wikidata.org/entity/Q113576104,William Jack,http://www.wikidata.org/entity/Q15482,William Jack
+http://www.wikidata.org/entity/Q139891927,Grace Bolt,http://www.wikidata.org/entity/Q15482,William Jack
+http://www.wikidata.org/entity/Q5387885,Erica Hooker,http://www.wikidata.org/entity/Q15573,Steve Hooker
+http://www.wikidata.org/entity/Q4368668,Maria Feodorovna Pozharskaya,http://www.wikidata.org/entity/Q15756,Dmitry Pozharsky
+http://www.wikidata.org/entity/Q138546596,Q138546596,http://www.wikidata.org/entity/Q15756,Dmitry Pozharsky
+http://www.wikidata.org/entity/Q110133674,Branko Šalamun,http://www.wikidata.org/entity/Q15794,Tomaž Šalamun
+http://www.wikidata.org/entity/Q124367066,Miša Šalamun,http://www.wikidata.org/entity/Q15794,Tomaž Šalamun
+http://www.wikidata.org/entity/Q81098,Jafar Khan,http://www.wikidata.org/entity/Q15859,Lotf Ali Khan
+http://www.wikidata.org/entity/Q71404803,Bomi Bulsara,http://www.wikidata.org/entity/Q15869,Freddie Mercury
+http://www.wikidata.org/entity/Q71405332,Jer Bulsara,http://www.wikidata.org/entity/Q15869,Freddie Mercury
+http://www.wikidata.org/entity/Q15980250,Mitchell  Winehouse,http://www.wikidata.org/entity/Q15897,Amy Winehouse
+http://www.wikidata.org/entity/Q15980251,Janis Seaton,http://www.wikidata.org/entity/Q15897,Amy Winehouse
+http://www.wikidata.org/entity/Q60633179,Donda West,http://www.wikidata.org/entity/Q15935,Kanye West
+http://www.wikidata.org/entity/Q75827668,Ray West,http://www.wikidata.org/entity/Q15935,Kanye West
+http://www.wikidata.org/entity/Q693649,August Breisky,http://www.wikidata.org/entity/Q15944,Walter Breisky
+http://www.wikidata.org/entity/Q15875407,François Schollaert,http://www.wikidata.org/entity/Q15956,Frans Schollaert
+http://www.wikidata.org/entity/Q120836306,Jeanne van der Schrieck,http://www.wikidata.org/entity/Q15956,Frans Schollaert
+http://www.wikidata.org/entity/Q155608,"Charlotte, Grand Duchess of Luxembourg",http://www.wikidata.org/entity/Q15988,"Jean, Grand Duke of Luxembourg"
+http://www.wikidata.org/entity/Q445045,"Prince Felix, Prince Consort of Luxembourg",http://www.wikidata.org/entity/Q15988,"Jean, Grand Duke of Luxembourg"
+http://www.wikidata.org/entity/Q2034973,Joos Somers,http://www.wikidata.org/entity/Q15993,Bart Somers
+http://www.wikidata.org/entity/Q15988,"Jean, Grand Duke of Luxembourg",http://www.wikidata.org/entity/Q16004,"Henri I, Grand Duke of Luxembourg"
+http://www.wikidata.org/entity/Q160984,Princess Joséphine-Charlotte of Belgium,http://www.wikidata.org/entity/Q16004,"Henri I, Grand Duke of Luxembourg"
+http://www.wikidata.org/entity/Q1685431,Karl Schäuble,http://www.wikidata.org/entity/Q16019,Wolfgang Schäuble
+http://www.wikidata.org/entity/Q14916276,Raphaël de Vogué,http://www.wikidata.org/entity/Q16053,Melchior de Vogüé
+http://www.wikidata.org/entity/Q14916327,Henriette-Christine de Vogüé,http://www.wikidata.org/entity/Q16053,Melchior de Vogüé
+http://www.wikidata.org/entity/Q10327658,Maurício Paiva de Lacerda,http://www.wikidata.org/entity/Q12077,Carlos Lacerda
+http://www.wikidata.org/entity/Q10309366,José Feliciano de Ataíde,http://www.wikidata.org/entity/Q12087,Austregésilo de Athayde
+http://www.wikidata.org/entity/Q123992640,Alfredo Délano Rojas,http://www.wikidata.org/entity/Q12089,Jorge Délano Frederick
+http://www.wikidata.org/entity/Q108840386,Jean Jacques Dunant,http://www.wikidata.org/entity/Q12091,Henry Dunant
+http://www.wikidata.org/entity/Q108840404,Anne Antoinette Colladon,http://www.wikidata.org/entity/Q12091,Henry Dunant
+http://www.wikidata.org/entity/Q12085,Gianluigi Bonelli,http://www.wikidata.org/entity/Q12105,Sergio Bonelli
+http://www.wikidata.org/entity/Q19938836,Tea Bertasi,http://www.wikidata.org/entity/Q12105,Sergio Bonelli
+http://www.wikidata.org/entity/Q106714589,Maung Phyo,http://www.wikidata.org/entity/Q12149,Thein Sein
+http://www.wikidata.org/entity/Q81794,Akhenaten,http://www.wikidata.org/entity/Q12154,TutanKhamun
+http://www.wikidata.org/entity/Q516435,The Younger Lady,http://www.wikidata.org/entity/Q12154,TutanKhamun
+http://www.wikidata.org/entity/Q6969610,Nathaniel Fillmore,http://www.wikidata.org/entity/Q12306,Millard Fillmore
+http://www.wikidata.org/entity/Q75767050,Phoebe Millard,http://www.wikidata.org/entity/Q12306,Millard Fillmore
+http://www.wikidata.org/entity/Q817649,Benjamin Pierce,http://www.wikidata.org/entity/Q12312,Franklin Pierce
+http://www.wikidata.org/entity/Q44129005,Anna Kendrick Pierce,http://www.wikidata.org/entity/Q12312,Franklin Pierce
+http://www.wikidata.org/entity/Q20767921,"James Buchanan, Sr.",http://www.wikidata.org/entity/Q12325,James Buchanan
+http://www.wikidata.org/entity/Q75766592,Elizabeth Speer Buchanan,http://www.wikidata.org/entity/Q12325,James Buchanan
+http://www.wikidata.org/entity/Q9338884,Caldas Júnior,http://www.wikidata.org/entity/Q12332,Breno Caldas
+http://www.wikidata.org/entity/Q1985246,Albert De Clerck,http://www.wikidata.org/entity/Q12498,Stefaan De Clerck
+http://www.wikidata.org/entity/Q28500863,German Chernev,http://www.wikidata.org/entity/Q12509,Svetlana Parkhomenko
+http://www.wikidata.org/entity/Q273514,Nabopolassar,http://www.wikidata.org/entity/Q12591,Nebuchadnezzar II
+http://www.wikidata.org/entity/Q214564,Ferdinand Hodler,http://www.wikidata.org/entity/Q12608,Hector Hodler
+http://www.wikidata.org/entity/Q105613618,Augustine Dupin,http://www.wikidata.org/entity/Q12608,Hector Hodler
+http://www.wikidata.org/entity/Q2997561,Ninurta-nadin-shumi,http://www.wikidata.org/entity/Q12610,Nebuchadnezzar I
+http://www.wikidata.org/entity/Q112343025,Arthur Waringhien,http://www.wikidata.org/entity/Q12622,Gaston Waringhien
+http://www.wikidata.org/entity/Q112343242,Élise Sophie Waringhien,http://www.wikidata.org/entity/Q12622,Gaston Waringhien
+http://www.wikidata.org/entity/Q64691437,Gottfried Ostwald,http://www.wikidata.org/entity/Q12658,Wilhelm Ostwald
+http://www.wikidata.org/entity/Q94774192,Elisabeth Ostwald,http://www.wikidata.org/entity/Q12658,Wilhelm Ostwald
+http://www.wikidata.org/entity/Q1071769,Baden Powell,http://www.wikidata.org/entity/Q12665,"Robert Baden-Powell, 1st Baron Baden-Powell"
+http://www.wikidata.org/entity/Q16868109,Henrietta Grace Smyth,http://www.wikidata.org/entity/Q12665,"Robert Baden-Powell, 1st Baron Baden-Powell"
+http://www.wikidata.org/entity/Q64140781,Jean Doumerg,http://www.wikidata.org/entity/Q12680,Paul Doumer
+http://www.wikidata.org/entity/Q11502744,Nitobe Jūjirō,http://www.wikidata.org/entity/Q12696,Nitobe Inazō
+http://www.wikidata.org/entity/Q243705,"Robert Gascoyne-Cecil, 3rd Marquess of Salisbury",http://www.wikidata.org/entity/Q12702,Robert Cecil
+http://www.wikidata.org/entity/Q5548243,"Georgina Gascoyne-Cecil, Marchioness of Salisbury",http://www.wikidata.org/entity/Q12702,Robert Cecil
+http://www.wikidata.org/entity/Q88004345,Rosalie Boyer,http://www.wikidata.org/entity/Q12718,Auguste Comte
+http://www.wikidata.org/entity/Q137219229,Q137219229,http://www.wikidata.org/entity/Q12735,John Amos Comenius
+http://www.wikidata.org/entity/Q51704751,Joan Puig i Bruguera,http://www.wikidata.org/entity/Q12750,Josep Puig i Cadafalch
+http://www.wikidata.org/entity/Q51704780,Teresa Cadafalch i Bogunyà,http://www.wikidata.org/entity/Q12750,Josep Puig i Cadafalch
+http://www.wikidata.org/entity/Q104381353,Vladimir Urusov,http://www.wikidata.org/entity/Q12763,Lev Urusov
+http://www.wikidata.org/entity/Q104381419,Yuliya Gagarina,http://www.wikidata.org/entity/Q12763,Lev Urusov
+http://www.wikidata.org/entity/Q123924523,Gyula Baghy,http://www.wikidata.org/entity/Q12773,Julio Baghy
+http://www.wikidata.org/entity/Q124598805,Mária Bodrogi,http://www.wikidata.org/entity/Q12773,Julio Baghy
+http://www.wikidata.org/entity/Q923742,László Polgár,http://www.wikidata.org/entity/Q12823,Susan Polgar
+http://www.wikidata.org/entity/Q23908557,Klára Polgár,http://www.wikidata.org/entity/Q12823,Susan Polgar
+http://www.wikidata.org/entity/Q24659974,Adolf Selten,http://www.wikidata.org/entity/Q12830,Reinhard Selten
+http://www.wikidata.org/entity/Q236921,Juana Enríquez,http://www.wikidata.org/entity/Q12860,Ferdinand II of Aragon
+http://www.wikidata.org/entity/Q312328,John II of Aragon,http://www.wikidata.org/entity/Q12860,Ferdinand II of Aragon
+http://www.wikidata.org/entity/Q7109912,Otto Øgrim,http://www.wikidata.org/entity/Q12878,Tron Øgrim
+http://www.wikidata.org/entity/Q126599056,Q126599056,http://www.wikidata.org/entity/Q12878,Tron Øgrim
+http://www.wikidata.org/entity/Q2502098,Dondinho,http://www.wikidata.org/entity/Q12897,Pelé
+http://www.wikidata.org/entity/Q126868954,Celeste Arantes,http://www.wikidata.org/entity/Q12897,Pelé
+http://www.wikidata.org/entity/Q13020,Tivadar Soros,http://www.wikidata.org/entity/Q12908,George Soros
+http://www.wikidata.org/entity/Q22244551,Elizabeth Soros,http://www.wikidata.org/entity/Q12908,George Soros
+http://www.wikidata.org/entity/Q137768461,Dorothy Kabua,http://www.wikidata.org/entity/Q12915,Amata Kabua
+http://www.wikidata.org/entity/Q7177,Jean-Marie Le Pen,http://www.wikidata.org/entity/Q12927,Marine Le Pen
+http://www.wikidata.org/entity/Q15730863,Pierrette Lalanne,http://www.wikidata.org/entity/Q12927,Marine Le Pen
+http://www.wikidata.org/entity/Q3082008,Francisque Perrut,http://www.wikidata.org/entity/Q12931,Bernard Perrut
+http://www.wikidata.org/entity/Q325711,Yves Rocard,http://www.wikidata.org/entity/Q12946,Q12946
+http://www.wikidata.org/entity/Q3426461,René Lagrange,http://www.wikidata.org/entity/Q12954,Georges Lagrange
+http://www.wikidata.org/entity/Q131468276,Calixte Bayrou,http://www.wikidata.org/entity/Q12963,François Bayrou
+http://www.wikidata.org/entity/Q131468299,Emma Sarthou,http://www.wikidata.org/entity/Q12963,François Bayrou
+http://www.wikidata.org/entity/Q12971,Leopold I of Belgium,http://www.wikidata.org/entity/Q12967,Leopold II of Belgium
+http://www.wikidata.org/entity/Q72795,Louise of Orléans,http://www.wikidata.org/entity/Q12967,Leopold II of Belgium
+http://www.wikidata.org/entity/Q61489,Countess Augusta Reuss of Ebersdorf,http://www.wikidata.org/entity/Q12971,Leopold I of Belgium
+http://www.wikidata.org/entity/Q455554,"Francis, Duke of Saxe-Coburg-Saalfeld",http://www.wikidata.org/entity/Q12971,Leopold I of Belgium
+http://www.wikidata.org/entity/Q235186,"Elisabeth of Bavaria, Queen of the Belgians",http://www.wikidata.org/entity/Q12973,Leopold III of Belgium
+http://www.wikidata.org/entity/Q55008046,Albert I of Belgium,http://www.wikidata.org/entity/Q12973,Leopold III of Belgium
+http://www.wikidata.org/entity/Q12973,Leopold III of Belgium,http://www.wikidata.org/entity/Q12976,Baudouin I of Belgium
+http://www.wikidata.org/entity/Q230238,Astrid of Sweden,http://www.wikidata.org/entity/Q12976,Baudouin I of Belgium
+http://www.wikidata.org/entity/Q59544808,Vic Van Rompuy,http://www.wikidata.org/entity/Q12983,Herman Van Rompuy
+http://www.wikidata.org/entity/Q3680247,Claudio Toscanini,http://www.wikidata.org/entity/Q13003,Arturo Toscanini
+http://www.wikidata.org/entity/Q11758,L. L. Zamenhof,http://www.wikidata.org/entity/Q13007,Lidia Zamenhof
+http://www.wikidata.org/entity/Q11739625,Klara Zamenhof,http://www.wikidata.org/entity/Q13007,Lidia Zamenhof
+http://www.wikidata.org/entity/Q126871717,Josef Jonas,http://www.wikidata.org/entity/Q13014,Franz Jonas
+http://www.wikidata.org/entity/Q126871733,Katharina Rokos,http://www.wikidata.org/entity/Q13014,Franz Jonas
+http://www.wikidata.org/entity/Q139553711,Moritz Mór Dov Schvarz,http://www.wikidata.org/entity/Q13020,Tivadar Soros
+http://www.wikidata.org/entity/Q6761976,Marian Shields Robinson,http://www.wikidata.org/entity/Q13133,Michelle Obama
+http://www.wikidata.org/entity/Q15982139,Fraser Robinson III,http://www.wikidata.org/entity/Q13133,Michelle Obama
+http://www.wikidata.org/entity/Q123776,Henri de Saussure,http://www.wikidata.org/entity/Q13230,Ferdinand de Saussure
+http://www.wikidata.org/entity/Q123776,Henri de Saussure,http://www.wikidata.org/entity/Q13237,René de Saussure
+http://www.wikidata.org/entity/Q336772,Mikalay Aladaw,http://www.wikidata.org/entity/Q13384,Vaĺmien Aladaŭ
+http://www.wikidata.org/entity/Q3918371,Alena Aladava,http://www.wikidata.org/entity/Q13384,Vaĺmien Aladaŭ
+http://www.wikidata.org/entity/Q786234,Auguste Walras,http://www.wikidata.org/entity/Q13509,Léon Walras
+http://www.wikidata.org/entity/Q20644414,Jean-Étienne Say,http://www.wikidata.org/entity/Q13513,Jean-Baptiste Say
+http://www.wikidata.org/entity/Q20644501,Françoise Castanet,http://www.wikidata.org/entity/Q13513,Jean-Baptiste Say
+http://www.wikidata.org/entity/Q46002506,Daniel Malthus,http://www.wikidata.org/entity/Q13526,Thomas Robert Malthus
+http://www.wikidata.org/entity/Q96083880,Catherine Graham,http://www.wikidata.org/entity/Q13526,Thomas Robert Malthus
+http://www.wikidata.org/entity/Q1355121,Erkki Laine,http://www.wikidata.org/entity/Q13540,Emma Laine
+http://www.wikidata.org/entity/Q17305015,Erika Laine,http://www.wikidata.org/entity/Q13540,Emma Laine
+http://www.wikidata.org/entity/Q1355121,Erkki Laine,http://www.wikidata.org/entity/Q13542,Essi Laine
+http://www.wikidata.org/entity/Q17305015,Erika Laine,http://www.wikidata.org/entity/Q13542,Essi Laine
+http://www.wikidata.org/entity/Q379984,Huitzilihuitl,http://www.wikidata.org/entity/Q13702,Moctezuma I
+http://www.wikidata.org/entity/Q6827205,Miahuaxihuitl,http://www.wikidata.org/entity/Q13702,Moctezuma I
+http://www.wikidata.org/entity/Q1989649,"Giuseppe Visconti di Modrone, 1st Duke of Grazzano Visconti",http://www.wikidata.org/entity/Q13888,Luchino Visconti
+http://www.wikidata.org/entity/Q76374126,Carla Erba,http://www.wikidata.org/entity/Q13888,Luchino Visconti
+http://www.wikidata.org/entity/Q452388,Franz Strauss,http://www.wikidata.org/entity/Q13894,Richard Strauss
+http://www.wikidata.org/entity/Q238402,Katherine Jackson,http://www.wikidata.org/entity/Q2831,Michael Jackson
+http://www.wikidata.org/entity/Q361297,Joe Jackson,http://www.wikidata.org/entity/Q2831,Michael Jackson
+http://www.wikidata.org/entity/Q109795726,Kaciaryna Łukašenka,http://www.wikidata.org/entity/Q2866,Alexander Lukashenka
+http://www.wikidata.org/entity/Q94403472,Marie de Saint-Exupéry,http://www.wikidata.org/entity/Q2908,Antoine de Saint-Exupéry
+http://www.wikidata.org/entity/Q116468528,Jean Marc de Saint-Exupéry,http://www.wikidata.org/entity/Q2908,Antoine de Saint-Exupéry
+http://www.wikidata.org/entity/Q75426212,Roger Barrow,http://www.wikidata.org/entity/Q2972,John Barrow
+http://www.wikidata.org/entity/Q75426215,Mary Dawson,http://www.wikidata.org/entity/Q2972,John Barrow
+http://www.wikidata.org/entity/Q107305843,John William Johnson,http://www.wikidata.org/entity/Q2998,Amy Johnson
+http://www.wikidata.org/entity/Q107305844,Amy Hodge,http://www.wikidata.org/entity/Q2998,Amy Johnson
+http://www.wikidata.org/entity/Q76105957,Sarah Bland Poythress,http://www.wikidata.org/entity/Q3034,Willoughby Newton
+http://www.wikidata.org/entity/Q81212,Pepin the Short,http://www.wikidata.org/entity/Q3044,Charlemagne
+http://www.wikidata.org/entity/Q266751,Bertrada of Laon,http://www.wikidata.org/entity/Q3044,Charlemagne
+http://www.wikidata.org/entity/Q15622066,Aristide Maurras,http://www.wikidata.org/entity/Q3048,Charles Maurras
+http://www.wikidata.org/entity/Q15622068,Marie-Pélagie Maurras,http://www.wikidata.org/entity/Q3048,Charles Maurras
+http://www.wikidata.org/entity/Q5968570,Georg Henrik Lybecker,http://www.wikidata.org/entity/Q3098,Georg Henrik Lybecker
+http://www.wikidata.org/entity/Q135855385,Catharina Grissbach,http://www.wikidata.org/entity/Q3098,Georg Henrik Lybecker
+http://www.wikidata.org/entity/Q329401,Paul Ricard,http://www.wikidata.org/entity/Q3101,Patrick Ricard
+http://www.wikidata.org/entity/Q75532089,Cecil William Dear,http://www.wikidata.org/entity/Q3121,Geoffrey Dear
+http://www.wikidata.org/entity/Q75532092,Violet Mildred Mackney,http://www.wikidata.org/entity/Q3121,Geoffrey Dear
+http://www.wikidata.org/entity/Q55859868,Ilse Rindt,http://www.wikidata.org/entity/Q3234,Jochen Rindt
+http://www.wikidata.org/entity/Q94804197,Karl Rindt,http://www.wikidata.org/entity/Q3234,Jochen Rindt
+http://www.wikidata.org/entity/Q76320638,John Baggott Sheppard,http://www.wikidata.org/entity/Q3247,Allen Sheppard
+http://www.wikidata.org/entity/Q76320639,Lily Marjorie Palmer,http://www.wikidata.org/entity/Q3247,Allen Sheppard
+http://www.wikidata.org/entity/Q76332455,Norman Shaw,http://www.wikidata.org/entity/Q3285,Michael Shaw
+http://www.wikidata.org/entity/Q91392,Pepin of Herstal,http://www.wikidata.org/entity/Q3301,Charles Martel
+http://www.wikidata.org/entity/Q465882,Alpaida,http://www.wikidata.org/entity/Q3301,Charles Martel
+http://www.wikidata.org/entity/Q80702934,Richard Walmesley Blair,http://www.wikidata.org/entity/Q3335,George Orwell
+http://www.wikidata.org/entity/Q96085755,Ida Mabel Limouzin,http://www.wikidata.org/entity/Q3335,George Orwell
+http://www.wikidata.org/entity/Q3350,Ptolemy VIII Physcon,http://www.wikidata.org/entity/Q3340,Ptolemy IX Lathyros
+http://www.wikidata.org/entity/Q40003,Cleopatra III of Egypt,http://www.wikidata.org/entity/Q3340,Ptolemy IX Lathyros
+http://www.wikidata.org/entity/Q3350,Ptolemy VIII Physcon,http://www.wikidata.org/entity/Q3345,Ptolemy X Alexander I
+http://www.wikidata.org/entity/Q40003,Cleopatra III of Egypt,http://www.wikidata.org/entity/Q3345,Ptolemy X Alexander I
+http://www.wikidata.org/entity/Q39957,Ptolemy V Epiphanes,http://www.wikidata.org/entity/Q3350,Ptolemy VIII Physcon
+http://www.wikidata.org/entity/Q40252,Cleopatra I Syra,http://www.wikidata.org/entity/Q3350,Ptolemy VIII Physcon
+http://www.wikidata.org/entity/Q88109557,Amelia Otis,http://www.wikidata.org/entity/Q3355,Amelia Earhart
+http://www.wikidata.org/entity/Q96216537,Edwin Stanton Earhart,http://www.wikidata.org/entity/Q3355,Amelia Earhart
+http://www.wikidata.org/entity/Q3365,Antiochus III the Great,http://www.wikidata.org/entity/Q3356,Antiochus IV Epiphanes
+http://www.wikidata.org/entity/Q237642,Laodice III,http://www.wikidata.org/entity/Q3356,Antiochus IV Epiphanes
+http://www.wikidata.org/entity/Q3365,Antiochus III the Great,http://www.wikidata.org/entity/Q3362,Seleucus IV Philopator
+http://www.wikidata.org/entity/Q237642,Laodice III,http://www.wikidata.org/entity/Q3362,Seleucus IV Philopator
+http://www.wikidata.org/entity/Q3373,Seleucus II Callinicus,http://www.wikidata.org/entity/Q3365,Antiochus III the Great
+http://www.wikidata.org/entity/Q269950,Laodice II,http://www.wikidata.org/entity/Q3365,Antiochus III the Great
+http://www.wikidata.org/entity/Q3373,Seleucus II Callinicus,http://www.wikidata.org/entity/Q3371,Seleucus III Ceraunus
+http://www.wikidata.org/entity/Q269950,Laodice II,http://www.wikidata.org/entity/Q3371,Seleucus III Ceraunus
+http://www.wikidata.org/entity/Q222930,Antiochus II Theos,http://www.wikidata.org/entity/Q3373,Seleucus II Callinicus
+http://www.wikidata.org/entity/Q237156,Laodice I,http://www.wikidata.org/entity/Q3373,Seleucus II Callinicus
+http://www.wikidata.org/entity/Q4818309,Tony Tarantino,http://www.wikidata.org/entity/Q3772,Quentin Tarantino
+http://www.wikidata.org/entity/Q136432406,Connie McHugh,http://www.wikidata.org/entity/Q3772,Quentin Tarantino
+http://www.wikidata.org/entity/Q15407116,Maurice Dupin de Francueil,http://www.wikidata.org/entity/Q3816,George Sand
+http://www.wikidata.org/entity/Q56021183,Sophie Victoire Delaborde,http://www.wikidata.org/entity/Q3816,George Sand
+http://www.wikidata.org/entity/Q3925,Grace Kelly,http://www.wikidata.org/entity/Q3910,"Albert II, Prince of Monaco"
+http://www.wikidata.org/entity/Q185025,"Rainier III, Prince of Monaco",http://www.wikidata.org/entity/Q3910,"Albert II, Prince of Monaco"
+http://www.wikidata.org/entity/Q12973,Leopold III of Belgium,http://www.wikidata.org/entity/Q3911,Albert II of Belgium
+http://www.wikidata.org/entity/Q230238,Astrid of Sweden,http://www.wikidata.org/entity/Q3911,Albert II of Belgium
+http://www.wikidata.org/entity/Q1334513,John B. Kelly Sr.,http://www.wikidata.org/entity/Q3925,Grace Kelly
+http://www.wikidata.org/entity/Q18715802,Margaret Majer,http://www.wikidata.org/entity/Q3925,Grace Kelly
+http://www.wikidata.org/entity/Q1179126,Montuherkhepeshef,http://www.wikidata.org/entity/Q4009,Ramesses IX
+http://www.wikidata.org/entity/Q1315982,Takhat,http://www.wikidata.org/entity/Q4009,Ramesses IX
+http://www.wikidata.org/entity/Q125381135,Karl Gustav Johann von Rennenkampff,http://www.wikidata.org/entity/Q4012,Paul von Rennenkampf
+http://www.wikidata.org/entity/Q126995838,Ingeborg von Rennenkampff,http://www.wikidata.org/entity/Q4012,Paul von Rennenkampf
+http://www.wikidata.org/entity/Q4009,Ramesses IX,http://www.wikidata.org/entity/Q4026,Ramesses X
+http://www.wikidata.org/entity/Q788945,Baketwernel,http://www.wikidata.org/entity/Q4026,Ramesses X
+http://www.wikidata.org/entity/Q56649006,Louis Simon,http://www.wikidata.org/entity/Q4028,Paul Simon
+http://www.wikidata.org/entity/Q75788691,Belle Simon,http://www.wikidata.org/entity/Q4028,Paul Simon
+http://www.wikidata.org/entity/Q41026710,Syd Charendoff,http://www.wikidata.org/entity/Q4029,Tara Strong
+http://www.wikidata.org/entity/Q41027330,Lucy Charendoff,http://www.wikidata.org/entity/Q4029,Tara Strong
+http://www.wikidata.org/entity/Q1532,Ramesses IV,http://www.wikidata.org/entity/Q4064,Ramesses V
+http://www.wikidata.org/entity/Q910463,Duatentopet,http://www.wikidata.org/entity/Q4064,Ramesses V
+http://www.wikidata.org/entity/Q1507996,Louis Andrieux,http://www.wikidata.org/entity/Q4128,Louis Aragon
+http://www.wikidata.org/entity/Q62603764,Marguerite Toucas-Massillon,http://www.wikidata.org/entity/Q4128,Louis Aragon
+http://www.wikidata.org/entity/Q356261,William McMahon,http://www.wikidata.org/entity/Q4223,Julian McMahon
+http://www.wikidata.org/entity/Q7561735,Sonia McMahon,http://www.wikidata.org/entity/Q4223,Julian McMahon
+http://www.wikidata.org/entity/Q231259,Billy Ray Cyrus,http://www.wikidata.org/entity/Q4235,Miley Cyrus
+http://www.wikidata.org/entity/Q4405278,Tish Cyrus,http://www.wikidata.org/entity/Q4235,Miley Cyrus
+http://www.wikidata.org/entity/Q118213886,Michel Aulas,http://www.wikidata.org/entity/Q4245,Jean-Michel Aulas
+http://www.wikidata.org/entity/Q3569677,Wolfgang Adam Töpffer,http://www.wikidata.org/entity/Q4247,Rodolphe Töpffer
+http://www.wikidata.org/entity/Q45557295,Aldo Platini,http://www.wikidata.org/entity/Q4261,Michel Platini
+http://www.wikidata.org/entity/Q106515594,Damasistratus of Chios,http://www.wikidata.org/entity/Q4318,Theopompus
+http://www.wikidata.org/entity/Q155385,Étienne Gnassingbé Eyadéma,http://www.wikidata.org/entity/Q4414,Faure Essozimna Gnassingbé
+http://www.wikidata.org/entity/Q121029110,Sabine Mensah,http://www.wikidata.org/entity/Q4414,Faure Essozimna Gnassingbé
+http://www.wikidata.org/entity/Q1292062,Edward Dickinson,http://www.wikidata.org/entity/Q4441,Emily Dickinson
+http://www.wikidata.org/entity/Q16738461,Emily Norcross Dickinson,http://www.wikidata.org/entity/Q4441,Emily Dickinson
+http://www.wikidata.org/entity/Q519985,Deborah Pratt,http://www.wikidata.org/entity/Q4461,Troian Bellisario
+http://www.wikidata.org/entity/Q710739,Donald P. Bellisario,http://www.wikidata.org/entity/Q4461,Troian Bellisario
+http://www.wikidata.org/entity/Q4983802,Bud Brown,http://www.wikidata.org/entity/Q4488,Clancy Brown
+http://www.wikidata.org/entity/Q131704644,John Homan Faris,http://www.wikidata.org/entity/Q4491,Anna Faris
+http://www.wikidata.org/entity/Q520275,George W. Romney,http://www.wikidata.org/entity/Q4496,Mitt Romney
+http://www.wikidata.org/entity/Q3247018,Lenore Romney,http://www.wikidata.org/entity/Q4496,Mitt Romney
+http://www.wikidata.org/entity/Q1818635,Max Moszkowicz,http://www.wikidata.org/entity/Q4505,Bram Moszkowicz
+http://www.wikidata.org/entity/Q109535746,Jonathan Harshman Winters,http://www.wikidata.org/entity/Q4538,Jonathan Winters
+http://www.wikidata.org/entity/Q109536111,Alice Kilgore Rodgers,http://www.wikidata.org/entity/Q4538,Jonathan Winters
+http://www.wikidata.org/entity/Q110414121,Timothy Wroughton Craig,http://www.wikidata.org/entity/Q4547,Daniel Craig
+http://www.wikidata.org/entity/Q110414150,Carol Olivia Williams,http://www.wikidata.org/entity/Q4547,Daniel Craig
+http://www.wikidata.org/entity/Q107154707,Joseph Connery,http://www.wikidata.org/entity/Q4573,Sean Connery
+http://www.wikidata.org/entity/Q107154708,Euphemia McLean,http://www.wikidata.org/entity/Q4573,Sean Connery
+http://www.wikidata.org/entity/Q7336,Otto Heinrich Frank,http://www.wikidata.org/entity/Q4583,Anne Frank
+http://www.wikidata.org/entity/Q7337,Edith Frank-Holländer,http://www.wikidata.org/entity/Q4583,Anne Frank
+http://www.wikidata.org/entity/Q1149,Indira Gandhi,http://www.wikidata.org/entity/Q4593,Rajiv Gandhi
+http://www.wikidata.org/entity/Q4989,Emperor Taizu of Liao,http://www.wikidata.org/entity/Q4991,Emperor Taizong of Liao
+http://www.wikidata.org/entity/Q1528,Ramesses III,http://www.wikidata.org/entity/Q5167,Ramesses VI
+http://www.wikidata.org/entity/Q106992566,Peter James Rowling,http://www.wikidata.org/entity/Q34660,Q34660
+http://www.wikidata.org/entity/Q106992568,Anne Rowling,http://www.wikidata.org/entity/Q34660,Q34660
+http://www.wikidata.org/entity/Q94875089,Ernst Klimt,http://www.wikidata.org/entity/Q34661,Gustav Klimt
+http://www.wikidata.org/entity/Q108750907,Anna Klimt,http://www.wikidata.org/entity/Q34661,Gustav Klimt
+http://www.wikidata.org/entity/Q109240592,Lucien Auguste Camus,http://www.wikidata.org/entity/Q34670,Albert Camus
+http://www.wikidata.org/entity/Q87939731,Joseph Shippen,http://www.wikidata.org/entity/Q34681,William Shippen
+http://www.wikidata.org/entity/Q107980442,Abigail Shippen,http://www.wikidata.org/entity/Q34681,William Shippen
+http://www.wikidata.org/entity/Q538533,John Lockwood Kipling,http://www.wikidata.org/entity/Q34743,Rudyard Kipling
+http://www.wikidata.org/entity/Q18526428,Alice MacDonald Kipling,http://www.wikidata.org/entity/Q34743,Rudyard Kipling
+http://www.wikidata.org/entity/Q437143,Alice Pike Barney,http://www.wikidata.org/entity/Q34782,Natalie Clifford Barney
+http://www.wikidata.org/entity/Q65038203,Albert Clifford Barney,http://www.wikidata.org/entity/Q34782,Natalie Clifford Barney
+http://www.wikidata.org/entity/Q1458971,Friedrich Engels,http://www.wikidata.org/entity/Q34787,Friedrich Engels
+http://www.wikidata.org/entity/Q116468500,Elisabeth Franziska Mauritia van Haar,http://www.wikidata.org/entity/Q34787,Friedrich Engels
+http://www.wikidata.org/entity/Q20767945,Jesse Root Grant,http://www.wikidata.org/entity/Q34836,Ulysses S. Grant
+http://www.wikidata.org/entity/Q64759245,Hannah Simpson Grant,http://www.wikidata.org/entity/Q34836,Ulysses S. Grant
+http://www.wikidata.org/entity/Q5481721,Francis Lenn Taylor,http://www.wikidata.org/entity/Q34851,Elizabeth Taylor
+http://www.wikidata.org/entity/Q7421777,Sara Sothern,http://www.wikidata.org/entity/Q34851,Elizabeth Taylor
+http://www.wikidata.org/entity/Q153717,Freeman Dyson,http://www.wikidata.org/entity/Q34896,Esther Dyson
+http://www.wikidata.org/entity/Q16089753,Verena Huber-Dyson,http://www.wikidata.org/entity/Q34896,Esther Dyson
+http://www.wikidata.org/entity/Q105698324,Nelly Hobsbaum,http://www.wikidata.org/entity/Q34933,Eric Hobsbawm
+http://www.wikidata.org/entity/Q114341146,Leopold Percy Hobsbaum,http://www.wikidata.org/entity/Q34933,Eric Hobsbawm
+http://www.wikidata.org/entity/Q2112630,Josiah Franklin,http://www.wikidata.org/entity/Q34969,Benjamin Franklin
+http://www.wikidata.org/entity/Q62571435,Abiah Folger,http://www.wikidata.org/entity/Q34969,Benjamin Franklin
+http://www.wikidata.org/entity/Q111444390,Arthur John Lawrence,http://www.wikidata.org/entity/Q34970,D. H. Lawrence
+http://www.wikidata.org/entity/Q8015464,"William McKinley, Sr.",http://www.wikidata.org/entity/Q35041,William McKinley
+http://www.wikidata.org/entity/Q75766765,Nancy Campbell Allison,http://www.wikidata.org/entity/Q35041,William McKinley
+http://www.wikidata.org/entity/Q76156061,Frederick Alvah Miller,http://www.wikidata.org/entity/Q35064,Agatha Christie
+http://www.wikidata.org/entity/Q76156063,Clarisa Margaret Boehmer,http://www.wikidata.org/entity/Q35064,Agatha Christie
+http://www.wikidata.org/entity/Q108652337,Friedrich Konrad Röntgen,http://www.wikidata.org/entity/Q35149,Wilhelm Conrad Röntgen
+http://www.wikidata.org/entity/Q108652346,Constance Charlotte Röntgen,http://www.wikidata.org/entity/Q35149,Wilhelm Conrad Röntgen
+http://www.wikidata.org/entity/Q96215905,Thomas Ruggles Pynchon Sr.,http://www.wikidata.org/entity/Q35155,Thomas Pynchon
+http://www.wikidata.org/entity/Q96215929,Catherine Frances Pynchon,http://www.wikidata.org/entity/Q35155,Thomas Pynchon
+http://www.wikidata.org/entity/Q20767966,Richard Falley Cleveland,http://www.wikidata.org/entity/Q35171,Grover Cleveland
+http://www.wikidata.org/entity/Q75577549,Anne Neal,http://www.wikidata.org/entity/Q35171,Grover Cleveland
+http://www.wikidata.org/entity/Q20767981,Jesse Hoover,http://www.wikidata.org/entity/Q35236,Herbert Hoover
+http://www.wikidata.org/entity/Q75766492,Hulda Randall Minthorn,http://www.wikidata.org/entity/Q35236,Herbert Hoover
+http://www.wikidata.org/entity/Q20767999,"George Tryon Harding, Sr.",http://www.wikidata.org/entity/Q35286,Warren G. Harding
+http://www.wikidata.org/entity/Q75766817,Phoebe Elizabeth Dickerson,http://www.wikidata.org/entity/Q35286,Warren G. Harding
+http://www.wikidata.org/entity/Q96243494,William Alvin Pitt,http://www.wikidata.org/entity/Q35332,Brad Pitt
+http://www.wikidata.org/entity/Q96243495,Jane Etta Hillhouse,http://www.wikidata.org/entity/Q35332,Brad Pitt
+http://www.wikidata.org/entity/Q970723,Nikolay Krasnov,http://www.wikidata.org/entity/Q35448,Pyotr Krasnov
+http://www.wikidata.org/entity/Q20768012,William Arthur,http://www.wikidata.org/entity/Q35498,Chester A. Arthur
+http://www.wikidata.org/entity/Q75766655,Malvina Stone,http://www.wikidata.org/entity/Q35498,Chester A. Arthur
+http://www.wikidata.org/entity/Q63676678,Louis-Auguste Cézanne,http://www.wikidata.org/entity/Q35548,Paul Cézanne
+http://www.wikidata.org/entity/Q111995602,Anne Elisabeth Aubert,http://www.wikidata.org/entity/Q35548,Paul Cézanne
+http://www.wikidata.org/entity/Q342969,Charles Altamont Doyle,http://www.wikidata.org/entity/Q35610,Q35610
+http://www.wikidata.org/entity/Q62938335,Mary Foley,http://www.wikidata.org/entity/Q35610,Q35610
+http://www.wikidata.org/entity/Q2055129,Tedald of Canossa,http://www.wikidata.org/entity/Q35611,Tedald
+http://www.wikidata.org/entity/Q60040644,Willa of Tuscany,http://www.wikidata.org/entity/Q35611,Tedald
+http://www.wikidata.org/entity/Q40061,Emma of Normandy,http://www.wikidata.org/entity/Q35618,Alfred Aetheling
+http://www.wikidata.org/entity/Q183499,Æthelred the Unready,http://www.wikidata.org/entity/Q35618,Alfred Aetheling
+http://www.wikidata.org/entity/Q637949,Alphonso Taft,http://www.wikidata.org/entity/Q35648,William Howard Taft
+http://www.wikidata.org/entity/Q1116352,Louise Taft,http://www.wikidata.org/entity/Q35648,William Howard Taft
+http://www.wikidata.org/entity/Q1701703,John Scott Harrison,http://www.wikidata.org/entity/Q35678,Benjamin Harrison
+http://www.wikidata.org/entity/Q75765977,Elizabeth Ramsey Irwin,http://www.wikidata.org/entity/Q35678,Benjamin Harrison
+http://www.wikidata.org/entity/Q20768025,Rutherford Hayes Jr.,http://www.wikidata.org/entity/Q35686,Rutherford B. Hayes
+http://www.wikidata.org/entity/Q75766748,Sophia Birchard,http://www.wikidata.org/entity/Q35686,Rutherford B. Hayes
+http://www.wikidata.org/entity/Q4498037,Vladimir Khlebnikov,http://www.wikidata.org/entity/Q35733,Velimir Khlebnikov
+http://www.wikidata.org/entity/Q54250846,Miguel de Espinoza,http://www.wikidata.org/entity/Q35802,Benedictus de Spinoza
+http://www.wikidata.org/entity/Q54251324,Hanna Debora d'Espinoza,http://www.wikidata.org/entity/Q35802,Benedictus de Spinoza
+http://www.wikidata.org/entity/Q7023106,Nguyễn Sinh Sắc,http://www.wikidata.org/entity/Q36014,Ho Chi Minh
+http://www.wikidata.org/entity/Q16030483,Hoàng Thị Loan,http://www.wikidata.org/entity/Q36014,Ho Chi Minh
+http://www.wikidata.org/entity/Q947039,Su Xun,http://www.wikidata.org/entity/Q36020,Su Shi
+http://www.wikidata.org/entity/Q18654093,Cheng（Wife of Su xun）,http://www.wikidata.org/entity/Q36020,Su Shi
+http://www.wikidata.org/entity/Q16030809,"John Calvin Coolidge, Sr.",http://www.wikidata.org/entity/Q36023,Calvin Coolidge
+http://www.wikidata.org/entity/Q75766515,Victoria Josephine Moor,http://www.wikidata.org/entity/Q36023,Calvin Coolidge
+http://www.wikidata.org/entity/Q5049496,Cassius Marcellus Clay Sr.,http://www.wikidata.org/entity/Q36107,Muhammad Ali
+http://www.wikidata.org/entity/Q6282262,Odessa Grady Clay,http://www.wikidata.org/entity/Q36107,Muhammad Ali
+http://www.wikidata.org/entity/Q2623520,Tina Knowles,http://www.wikidata.org/entity/Q36153,Beyoncé
+http://www.wikidata.org/entity/Q3043962,Mathew Knowles,http://www.wikidata.org/entity/Q36153,Beyoncé
+http://www.wikidata.org/entity/Q108884045,Gloria James,http://www.wikidata.org/entity/Q36159,LeBron James
+http://www.wikidata.org/entity/Q111474473,Anthony McClelland,http://www.wikidata.org/entity/Q36159,LeBron James
+http://www.wikidata.org/entity/Q311469,Mariana of Austria,http://www.wikidata.org/entity/Q36174,Charles II of Spain
+http://www.wikidata.org/entity/Q691402,Philip IV of Spain,http://www.wikidata.org/entity/Q36174,Charles II of Spain
+http://www.wikidata.org/entity/Q76062132,Abraham Stoker,http://www.wikidata.org/entity/Q36184,Bram Stoker
+http://www.wikidata.org/entity/Q114767307,Charlotte Stoker,http://www.wikidata.org/entity/Q36184,Bram Stoker
+http://www.wikidata.org/entity/Q2600532,Vikramaditya VI,http://www.wikidata.org/entity/Q36210,Somesvara III
+http://www.wikidata.org/entity/Q20900225,Edwardes Zuckerberg,http://www.wikidata.org/entity/Q36215,Mark Zuckerberg
+http://www.wikidata.org/entity/Q20900226,Karen Kempner,http://www.wikidata.org/entity/Q36215,Mark Zuckerberg
+http://www.wikidata.org/entity/Q5107973,Václav M. Havel,http://www.wikidata.org/entity/Q36233,Václav Havel
+http://www.wikidata.org/entity/Q18676875,Božena Vavrečková,http://www.wikidata.org/entity/Q36233,Václav Havel
+http://www.wikidata.org/entity/Q170467,Philip V of Spain,http://www.wikidata.org/entity/Q36234,Charles III of Spain
+http://www.wikidata.org/entity/Q229867,Elisabeth Farnese,http://www.wikidata.org/entity/Q36234,Charles III of Spain
+http://www.wikidata.org/entity/Q270777,Gunnora,http://www.wikidata.org/entity/Q36242,Robert le Danois
+http://www.wikidata.org/entity/Q333359,Richard I of Normandy,http://www.wikidata.org/entity/Q36242,Robert le Danois
+http://www.wikidata.org/entity/Q63462799,Louis Bardot,http://www.wikidata.org/entity/Q36268,Brigitte Bardot
+http://www.wikidata.org/entity/Q75470766,Anne-Marie Mucel,http://www.wikidata.org/entity/Q36268,Brigitte Bardot
+http://www.wikidata.org/entity/Q123048673,Gerald T. Hathaway,http://www.wikidata.org/entity/Q36301,Anne Hathaway
+http://www.wikidata.org/entity/Q123048710,Kate McCauley Hathaway,http://www.wikidata.org/entity/Q36301,Anne Hathaway
+http://www.wikidata.org/entity/Q15295548,Сleobulina,http://www.wikidata.org/entity/Q36303,Thales
+http://www.wikidata.org/entity/Q26237606,Examyas,http://www.wikidata.org/entity/Q36303,Thales
+http://www.wikidata.org/entity/Q2941202,Cassandra Leigh,http://www.wikidata.org/entity/Q36322,Jane Austen
+http://www.wikidata.org/entity/Q3101397,George Austen,http://www.wikidata.org/entity/Q36322,Jane Austen
+http://www.wikidata.org/entity/Q9685,"Diana, Princess of Wales",http://www.wikidata.org/entity/Q36812,"William, Prince of Wales"
+http://www.wikidata.org/entity/Q37063,Andronikos III Palaiologos,http://www.wikidata.org/entity/Q37070,John V Palaiologos
+http://www.wikidata.org/entity/Q37070,John V Palaiologos,http://www.wikidata.org/entity/Q37078,Andronikos IV Palaiologos
+http://www.wikidata.org/entity/Q37072,John III Doukas Vatatzes,http://www.wikidata.org/entity/Q37082,Theodore II Laskaris
+http://www.wikidata.org/entity/Q37074,John VII Palaiologos,http://www.wikidata.org/entity/Q37089,Andronikos V Palaiologos
+http://www.wikidata.org/entity/Q37070,John V Palaiologos,http://www.wikidata.org/entity/Q37097,Manuel II Palaiologos
+http://www.wikidata.org/entity/Q37067,Andronikos II Palaiologos,http://www.wikidata.org/entity/Q37098,Michael IX Palaiologos
+http://www.wikidata.org/entity/Q109868222,Julius Rix,http://www.wikidata.org/entity/Q16319,Felice Rix-Ueno
+http://www.wikidata.org/entity/Q109868345,Valerie Rix,http://www.wikidata.org/entity/Q16319,Felice Rix-Ueno
+http://www.wikidata.org/entity/Q19560317,Reuben David,http://www.wikidata.org/entity/Q16383,Esther David
+http://www.wikidata.org/entity/Q8153759,Kao Chun-Hsiang,http://www.wikidata.org/entity/Q16389,Charles K. Kao
+http://www.wikidata.org/entity/Q15452283,Maud Humphrey,http://www.wikidata.org/entity/Q16390,Humphrey Bogart
+http://www.wikidata.org/entity/Q96215981,Belmont DeForest Bogart,http://www.wikidata.org/entity/Q16390,Humphrey Bogart
+http://www.wikidata.org/entity/Q712093,Lee Hoi-chuen,http://www.wikidata.org/entity/Q16397,Bruce Lee
+http://www.wikidata.org/entity/Q23034463,Grace Ho,http://www.wikidata.org/entity/Q16397,Bruce Lee
+http://www.wikidata.org/entity/Q116480418,James Thomas Mitchum,http://www.wikidata.org/entity/Q16472,Robert Mitchum
+http://www.wikidata.org/entity/Q116480419,Ann Harriet Gunderson,http://www.wikidata.org/entity/Q16472,Robert Mitchum
+http://www.wikidata.org/entity/Q26220341,Joan Warnow-Blewett,http://www.wikidata.org/entity/Q16479,Tandy Warnow
+http://www.wikidata.org/entity/Q102116474,Omar Wing,http://www.wikidata.org/entity/Q16490,Jeannette Wing
+http://www.wikidata.org/entity/Q112380909,Bertie J. Woods,http://www.wikidata.org/entity/Q16492,Mary Lee Woods
+http://www.wikidata.org/entity/Q112380914,Isa Frances Lee Burrows,http://www.wikidata.org/entity/Q16492,Mary Lee Woods
+http://www.wikidata.org/entity/Q55854950,Johann Georg Liebig,http://www.wikidata.org/entity/Q16571,Justus von Liebig
+http://www.wikidata.org/entity/Q14368694,Chiang Chao-tsung,http://www.wikidata.org/entity/Q16574,Chiang Kai-shek
+http://www.wikidata.org/entity/Q14368700,Wang Caiyu,http://www.wikidata.org/entity/Q16574,Chiang Kai-shek
+http://www.wikidata.org/entity/Q11133618,Jiang Shijun,http://www.wikidata.org/entity/Q16597,Jiang Zemin
+http://www.wikidata.org/entity/Q107015379,Wang Zhelan,http://www.wikidata.org/entity/Q16597,Jiang Zemin
+http://www.wikidata.org/entity/Q114632433,Yang Zhiyun,http://www.wikidata.org/entity/Q16628,Wen Jiabao
+http://www.wikidata.org/entity/Q137719992,Q137719992,http://www.wikidata.org/entity/Q16785,Conrad of Parzham
+http://www.wikidata.org/entity/Q137720005,Q137720005,http://www.wikidata.org/entity/Q16785,Conrad of Parzham
+http://www.wikidata.org/entity/Q60912,Duchess Sophie Charlotte in Bavaria,http://www.wikidata.org/entity/Q16801,Prince Emmanuel d’Orléans
+http://www.wikidata.org/entity/Q138786,"Prince Ferdinand, Duke of Alençon",http://www.wikidata.org/entity/Q16801,Prince Emmanuel d’Orléans
+http://www.wikidata.org/entity/Q2663300,Eliza Poe,http://www.wikidata.org/entity/Q16867,Edgar Allan Poe
+http://www.wikidata.org/entity/Q3018630,"David Poe, Jr.",http://www.wikidata.org/entity/Q16867,Edgar Allan Poe
+http://www.wikidata.org/entity/Q252311,Farkas Bolyai,http://www.wikidata.org/entity/Q16924,János Bolyai
+http://www.wikidata.org/entity/Q3765609,Giorgio Montini,http://www.wikidata.org/entity/Q16975,Paul VI
+http://www.wikidata.org/entity/Q505031,Sergey Solovyov,http://www.wikidata.org/entity/Q16996,Vsevolod Solovyov
+http://www.wikidata.org/entity/Q131566950,Kalle Vierto,http://www.wikidata.org/entity/Q17090,Paavo Vierto
+http://www.wikidata.org/entity/Q702111,Charlie Soong,http://www.wikidata.org/entity/Q17132,Soong Ching-ling
+http://www.wikidata.org/entity/Q4195655,Ni Kwei-tseng,http://www.wikidata.org/entity/Q17132,Soong Ching-ling
+http://www.wikidata.org/entity/Q702111,Charlie Soong,http://www.wikidata.org/entity/Q17135,Sòng Měilíng
+http://www.wikidata.org/entity/Q4195655,Ni Kwei-tseng,http://www.wikidata.org/entity/Q17135,Sòng Měilíng
+http://www.wikidata.org/entity/Q139389839,William Milk,http://www.wikidata.org/entity/Q17141,Harvey Milk
+http://www.wikidata.org/entity/Q151305,Christian IX of Denmark,http://www.wikidata.org/entity/Q17142,George I of Greece
+http://www.wikidata.org/entity/Q166028,Louise of Hesse-Kassel,http://www.wikidata.org/entity/Q17142,George I of Greece
+http://www.wikidata.org/entity/Q313310,Jacopo Bellini,http://www.wikidata.org/entity/Q17169,Giovanni Bellini
+http://www.wikidata.org/entity/Q2384743,Diki Tsering,http://www.wikidata.org/entity/Q17293,Tenzin Gyatso
+http://www.wikidata.org/entity/Q16906376,Choekyong Tsering,http://www.wikidata.org/entity/Q17293,Tenzin Gyatso
+http://www.wikidata.org/entity/Q134082288,Wan Shi,http://www.wikidata.org/entity/Q17410,Zhou Enlai
+http://www.wikidata.org/entity/Q100559755,Max von Neumann,http://www.wikidata.org/entity/Q17455,John von Neumann
+http://www.wikidata.org/entity/Q108877541,Margaret Neumann,http://www.wikidata.org/entity/Q17455,John von Neumann
+http://www.wikidata.org/entity/Q2626810,André Kana Biyik,http://www.wikidata.org/entity/Q17491,Jean Armel Kana Biyik
+http://www.wikidata.org/entity/Q262607,Geraldo Francisco dos Santos,http://www.wikidata.org/entity/Q17492,Jonathan dos Santos
+http://www.wikidata.org/entity/Q350761,Mazinho,http://www.wikidata.org/entity/Q17493,Thiago Alcântara
+http://www.wikidata.org/entity/Q92888372,Montserrat Bernabeu i Guitart,http://www.wikidata.org/entity/Q17507,Gerard Piqué
+http://www.wikidata.org/entity/Q105952378,Diego Maradona Sr.,http://www.wikidata.org/entity/Q17515,Diego Maradona
+http://www.wikidata.org/entity/Q23616993,James McNulty,http://www.wikidata.org/entity/Q17520,Kathleen Antonelli
+http://www.wikidata.org/entity/Q706800,Jia Kui,http://www.wikidata.org/entity/Q17585,Jia Chong
+http://www.wikidata.org/entity/Q40741192,Orentius of Huesca,http://www.wikidata.org/entity/Q17590,Lawrence of Rome
+http://www.wikidata.org/entity/Q40741207,Patientia of Huesca,http://www.wikidata.org/entity/Q17590,Lawrence of Rome
+http://www.wikidata.org/entity/Q18529210,Bob Stawell Ball,http://www.wikidata.org/entity/Q17672,Anne Elizabeth Ball
+http://www.wikidata.org/entity/Q5664672,Harriot Eaton Stanton Blatch,http://www.wikidata.org/entity/Q17676,Nora Stanton Blatch Barney
+http://www.wikidata.org/entity/Q5402632,Frank Hawking,http://www.wikidata.org/entity/Q17714,Stephen Hawking
+http://www.wikidata.org/entity/Q107337190,Isobel Eileen Hawking,http://www.wikidata.org/entity/Q17714,Stephen Hawking
+http://www.wikidata.org/entity/Q310453,Shunzhi Emperor,http://www.wikidata.org/entity/Q17790,Kangxi Emperor
+http://www.wikidata.org/entity/Q1036431,Empress Xiaokangzhang,http://www.wikidata.org/entity/Q17790,Kangxi Emperor
+http://www.wikidata.org/entity/Q105076660,John Clayton,http://www.wikidata.org/entity/Q17893,John Clayton
+http://www.wikidata.org/entity/Q29572131,Albert Schulz,http://www.wikidata.org/entity/Q17905,Martin Schulz
+http://www.wikidata.org/entity/Q29572133,Clara Schulz,http://www.wikidata.org/entity/Q17905,Martin Schulz
+http://www.wikidata.org/entity/Q113399793,Jan Prosper Schoemaker,http://www.wikidata.org/entity/Q17919,Wolff Schoemaker
+http://www.wikidata.org/entity/Q6837118,Li Fengsan,http://www.wikidata.org/entity/Q18111,Li Keqiang
+http://www.wikidata.org/entity/Q528476,John Bartram,http://www.wikidata.org/entity/Q18243,William Bartram
+http://www.wikidata.org/entity/Q96143854,Ann Mendenhall,http://www.wikidata.org/entity/Q18243,William Bartram
+http://www.wikidata.org/entity/Q22829318,Zhu Kuanshu,http://www.wikidata.org/entity/Q18285,Zhu Rongji
+http://www.wikidata.org/entity/Q3369827,Li Shuoxun,http://www.wikidata.org/entity/Q18301,Li Peng
+http://www.wikidata.org/entity/Q16907256,Zhao Juntao,http://www.wikidata.org/entity/Q18301,Li Peng
